@@ -1,12 +1,12 @@
 {
-  "versionCode": 31,
-  "version": "3.12.1",
+  "versionCode": 32,
+  "version": "3.12.2",
   "date": "2026-12-13",
-  "title": "إصلاح فوري لظهور تطبيقات المتجر وجسر أندرويد (PlusBridge)",
+  "title": "إصلاح استجابة أزرار اختبار CarPropertyManager + لوحة Native",
   "changelog": [
-    "إصلاح ربط جسر PlusBridge لقراءة المتجر السحابي وتثبيت التطبيقات واختبار CarPropertyManager على أندرويد 9 بدون أخطاء.",
-    "إظهار تطبيق خرائط إيدو بلس (EadoNav 2024) فوراً في المتجر مع دعم المزامنة السحابية عبر GitHub و jsDelivr.",
-    "تفعيل تطبيق الخريطة تلقائياً كملاحة افتراضية في الشاشة الرئيسية عند التثبيت."
+    "إصلاح استجابة اللمس لزرّي btnTestWindow و btnListProps برفعهما لمقدمة الواجهة (z-index / elevation=12dp) وفصلهما عن ScrollView.",
+    "إضافة لوحة اختبار Native أصلية داخل MainActivity (مع setOnClickListener داخل onCreate وطباعة فورية «تم الضغط على الزر...» في logText).",
+    "الإبقاء على متجر إيدو بلس وتطبيق خرائط إيدو بلس (EadoNav 2024) مفعلين بالكامل."
   ],
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
