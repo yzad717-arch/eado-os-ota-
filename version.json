@@ -1,12 +1,13 @@
 {
-  "versionCode": 32,
-  "version": "3.12.2",
+  "versionCode": 33,
+  "version": "3.13.0",
   "date": "2026-12-13",
-  "title": "إصلاح استجابة أزرار اختبار CarPropertyManager + لوحة Native",
+  "title": "دعم نبضة الإحصائيات الخاصة بالمالك (مجهولة ومشفّرة HTTPS)",
   "changelog": [
-    "إصلاح استجابة اللمس لزرّي btnTestWindow و btnListProps برفعهما لمقدمة الواجهة (z-index / elevation=12dp) وفصلهما عن ScrollView.",
-    "إضافة لوحة اختبار Native أصلية داخل MainActivity (مع setOnClickListener داخل onCreate وطباعة فورية «تم الضغط على الزر...» في logText).",
-    "الإبقاء على متجر إيدو بلس وتطبيق خرائط إيدو بلس (EadoNav 2024) مفعلين بالكامل."
+    "إضافة نبضة اتصال خفيفة ومجهولة (UUID عشوائي فقط بدون أي بيانات شخصية أو موقع) لمتابعة عدد المثبّتين والمتصلين الآن.",
+    "دعم قراءة رابط خادم الإحصائيات السحابي (analyticsUrl) تلقائياً من version.json عبر HTTPS فقط.",
+    "إصلاح كامل لاستجابة أزرار CarPropertyManager مع لوحة Native مدمجة ومتجر تطبيقات إيدو بلس."
   ],
+  "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
