@@ -1,12 +1,14 @@
 {
-  "versionCode": 36,
-  "version": "3.16.0",
+  "versionCode": 37,
+  "version": "3.17.0",
   "date": "2026-12-13",
-  "title": "إضافة نمط البطاقات الجديد: الزجاج السائل (Liquid Glass)",
+  "title": "حزمة التصميم الفاخرة الكاملة (Dynamic Island + Floating Dock + MBUX)",
   "changelog": [
-    "إضافة خيار «زجاج سائل» (Liquid Glass) داخل استوديو المظهر ← نمط البطاقات مع حواف ضوئية لامعة وانعكاس زجاجي علوي فاخر.",
-    "متوافق 100% بسلاسة 60fps مع شاشة شانجان أندرويد 9 (بدون backdrop-filter الثقيل) ويدعم الوضع الليلي والنهاري.",
-    "دعم التفعيل الصوتي عبر المساعد الذكي بقول «زجاج سائل»، مع الإبقاء على النمط الحالي دون تغيير تلقائي."
+    "الجزيرة الديناميكية العلوية (Dynamic Island) للصلاة والتنبيهات بتباين ناصع ومؤشر حي.",
+    "الشريط السفلي العائم (Floating Glass Dock) مع نقطة توهج ضوئية للصفحة النشطة.",
+    "قوس السرعة الذكي المتغيّر اللون حسب سرعتك (أزرق ← أخضر ← برتقالي ← أحمر).",
+    "4 ثيمات سيارات فاخرة جاهزة بلمسة واحدة (CarPlay Liquid، Mercedes MBUX، Porsche GT Sport، HarmonyOS).",
+    "موجة صوتية حية (Live Equalizer) في مشغل الموسيقى والراديو + انتقالات صفحات ناعمة + التصميم الليلي المريح للعين (Anti-Glare)."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
