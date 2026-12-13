@@ -1,4 +1,17 @@
 {
   "updated": "2026-12-13",
-  "apps": []
+  "apps": [
+    {
+      "id": "eado_nav_2024",
+      "pkg": "com.eado.navhud",
+      "name": "خرائط إيدو بلس (EadoNav 2024)",
+      "desc": "تطبيق الملاحة والخرائط الموقّع لشاشة شانجان إيدو بلس — يُفعّل كملاحة افتراضية في الرئيسية",
+      "version": "3.1.1",
+      "size": "0.3 MB",
+      "category": "nav",
+      "defaultNav": true,
+      "icon": "img/icon_eadonav.png",
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoNav_2024_Signed.apk"
+    }
+  ]
 }
