@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "apps": [
+    {
+      "id": "organic_maps",
+      "pkg": "app.organicmaps.web",
+      "name": "خرائط أورجانيك (Organic Maps)",
+      "desc": "خرائط وملاحة كاملة بدون إنترنت وتوجيه صوتي عربي — متوافقة 100% مع أندرويد 9 بدون خدمات جوجل وموقّعة بشهادة شانجان",
+      "version": "2026.12.02",
+      "size": "49.9 MB",
+      "category": "nav",
+      "defaultNav": true,
+      "icon": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/icon_organicmaps.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/OrganicMaps_Changan_Signed.apk"
+    },
     {
       "id": "eado_nav_2024",
       "pkg": "com.eado.navhud",
