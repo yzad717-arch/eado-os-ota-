@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "apps": [
+    {
+      "id": "eado_plus_os_v61",
+      "pkg": "com.eado.plusos",
+      "name": "تحديث إيدو بلس OS الكامل (v6.1.0 APK)",
+      "desc": "تثبيت وتحديث تطبيق إيدو بلس OS الكامل مباشرة من داخل المتجر بدون فلاشة USB — يشمل تسريع الأداء + خرائط 18 دولة أوفلاين + شريط العودة العائم + ضغط أيقونات WEBP (موقّع بشهادة شانجان)",
+      "version": "6.1.0",
+      "size": "2.4 MB",
+      "category": "system",
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
+    },
     {
       "id": "organic_maps",
       "pkg": "app.organicmaps.web",
