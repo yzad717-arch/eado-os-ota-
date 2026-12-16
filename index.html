@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مثبّت إيدو بلس OS المباشر — بدون فلاشة (WebADB)</title>
+  <style>
+    :root {
+      --bg: #050914;
+      --surface: #0e1628;
+      --surface2: #15213b;
+      --border: rgba(148,163,184,0.18);
+      --accent: #2563eb;
+      --cyan: #38bdf8;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --text: #f8fafc;
+      --text2: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at 50% -10%, #172d5e 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 24px 16px 56px; }
+
+    /* تنبيه المجانية */
+    .free-banner {
+      background: linear-gradient(135deg, rgba(239,68,68,0.16), rgba(220,38,38,0.08));
+      border: 1.5px solid rgba(239,68,68,0.48);
+      border-radius: 16px;
+      padding: 12px 16px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .free-banner b { color: #fca5a5; font-size: 14.5px; display: block; margin-bottom: 3px; }
+    .free-banner span { color: var(--text2); font-size: 12.5px; }
+
+    /* الهيدر */
+    .hero {
+      text-align: center;
+      padding: 26px 20px;
+      background: linear-gradient(160deg, rgba(15,23,42,0.94), rgba(10,16,32,0.96));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+      margin-bottom: 16px;
+    }
+    .emblem {
+      width: 68px; height: 68px; margin: 0 auto 12px; border-radius: 20px;
+      background: linear-gradient(135deg, #1d4ed8, #0284c7);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 10px 30px rgba(37,99,235,0.45);
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; font-weight: 900; letter-spacing: -0.3px; }
+    .hero-sub { color: var(--text2); font-size: 14px; margin: 0 0 14px; line-height: 1.65; }
+    .hero-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 999px; font-size: 12px; font-weight: 800;
+      background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.35); color: #7dd3fc;
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    }
+    .status-pill.on { background: rgba(16,185,129,0.18); border: 1px solid rgba(16,185,129,0.5); color: #6ee7b7; }
+    .status-pill.off { background: rgba(148,163,184,0.12); border: 1px solid var(--border); color: var(--text2); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .card-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 10px; margin-bottom: 14px;
+    }
+    .card-title { font-size: 16px; font-weight: 900; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 18px; border-radius: 14px; border: 1px solid var(--border);
+      background: var(--surface2); color: var(--text); font-size: 14.5px; font-weight: 800;
+      cursor: pointer; transition: transform 0.12s, filter 0.12s;
+    }
+    .btn:hover:not(:disabled) { filter: brightness(1.12); }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn.primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); border-color: #3b82f6; color: #fff; }
+    .btn.launch { background: linear-gradient(135deg, #059669, #10b981); border-color: #34d399; color: #fff; }
+    .btn.amber { background: linear-gradient(135deg, #d97706, #f59e0b); border-color: #fbbf24; color: #090e1a; }
+    .btn.danger { background: rgba(239,68,68,0.14); border-color: rgba(239,68,68,0.42); color: #fca5a5; }
+    .btn.sm { padding: 9px 13px; font-size: 12.5px; border-radius: 11px; }
+    .btn.full { width: 100%; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-row > * { flex: 1; min-width: 190px; }
+
+    .device-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px; margin-top: 14px;
+    }
+    .dev-cell {
+      background: #080e1c; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
+    }
+    .dev-cell small { display: block; font-size: 11px; color: var(--text2); margin-bottom: 3px; }
+    .dev-cell b { font-size: 13.5px; font-weight: 800; }
+
+    .disabled-panel { opacity: 0.58; }
+
+    /* شريط التقدم */
+    .prog-wrap {
+      margin-top: 14px; padding: 14px; border-radius: 14px;
+      background: #080e1c; border: 1px solid rgba(56,189,248,0.35);
+    }
+    .prog-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; margin-bottom: 8px; }
+    .prog-track { height: 10px; border-radius: 99px; background: rgba(148,163,184,0.16); overflow: hidden; }
+    .prog-fill {
+      height: 100%; width: 0%; border-radius: 99px;
+      background: linear-gradient(90deg, #2563eb, #38bdf8, #10b981);
+      transition: width 0.2s ease;
+    }
+
+    .opt-row {
+      display: flex; align-items: center; gap: 8px; margin-top: 12px;
+      font-size: 13px; color: var(--text2); font-weight: 700;
+    }
+    .opt-row input { width: 17px; height: 17px; accent-color: var(--green); }
+
+    .warn-box {
+      padding: 12px 14px; border-radius: 14px; margin-bottom: 14px;
+      background: rgba(245,158,11,0.14); border: 1px solid rgba(245,158,11,0.45);
+      color: #fde68a; font-size: 13px; line-height: 1.65; font-weight: 700;
+    }
+
+    details {
+      background: #091021; border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px;
+    }
+    summary { cursor: pointer; font-weight: 800; font-size: 14px; color: var(--cyan); }
+    .steps-ol { margin: 10px 0 0; padding-right: 20px; font-size: 13px; color: var(--text2); line-height: 1.85; }
+    .steps-ol b { color: var(--text); }
+
+    .log-box {
+      background: #060a14; border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px; height: 150px; overflow-y: auto; font-family: Consolas, Tahoma, sans-serif;
+      font-size: 12px; line-height: 1.7;
+    }
+    .log-line.info { color: #cbd5e1; }
+    .log-line.ok { color: #34d399; font-weight: 700; }
+    .log-line.warn { color: #fbbf24; }
+    .log-line.err { color: #f87171; font-weight: 700; }
+
+    .footer-links {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px;
+    }
+    .footer-links a {
+      text-decoration: none; display: inline-flex; align-items: center; gap: 7px;
+      padding: 10px 16px; border-radius: 12px; font-size: 13px; font-weight: 800;
+    }
+    .link-tg { background: linear-gradient(135deg, #229ED9, #1d82b5); color: #fff; }
+    .link-sup { background: linear-gradient(135deg, #f59e0b, #d97706); color: #090e1a; }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- تنبيه المجانية -->
+    <div class="free-banner">
+      <b>⚠️ هذا التطبيق مجاني بالكامل — لا أسمح ببيعه نهائياً</b>
+      <span>موقع التثبيت الرسمي الحصري لتطبيق إيدو بلس OS لشاشات شانجان — بدون فلاشة USB</span>
+    </div>
+
+    <!-- الهيدر -->
+    <div class="hero">
+      <div class="emblem">
+        <svg viewBox="0 0 64 64" fill="none" style="width:42px;height:42px;">
+          <path d="M18 20L32 47L46 20H39.5L32 35.2L24.5 20H18Z" fill="#ffffff"/>
+          <path d="M27.5 17H36.5L32 25.5L27.5 17Z" fill="#7dd3fc"/>
+        </svg>
+      </div>
+      <h1>مثبّت إيدو بلس OS المباشر</h1>
+      <p class="hero-sub">
+        ثبّت تطبيق <b>إيدو بلس OS</b> مباشرة على شاشة سيارتك شانجان عبر الكابل من المتصفح، فعّل صلاحياته تلقائياً، و<b>افتح التطبيق مباشرة على الشاشة من هنا</b> — بدون فلاشة USB!
+      </p>
+      <div class="hero-badges">
+        <span class="pill" id="latestVerBadge">الإصدار الرسمي الأحدث: v6.2.2</span>
+        <span class="pill">⚡ تثبيت + فتح مباشر عبر WebADB</span>
+        <span class="pill">🛡️ موقّع بشهادة شانجان</span>
+      </div>
+    </div>
+
+    <!-- تحذير في حال عدم دعم المتصفح لـ WebUSB -->
+    <div id="webUsbWarn" class="warn-box hidden">
+      ⚠️ متصفحك الحالي لا يدعم التوصيل المباشر (WebUSB). يرجى فتح هذا الرابط عبر متصفح <b>Google Chrome</b> أو <b>Microsoft Edge</b> على لابتوب (Windows/Mac) أو جوال أندرويد مع وصلة USB OTG.
+    </div>
+
+    <!-- الخطوة 1: توصيل شاشة السيارة -->
+    <div class="card">
+      <div class="card-head">
+        <span class="card-title">1️⃣ توصيل شاشة شانجان (USB / WebADB)</span>
+        <span class="status-pill off" id="connStatusBadge">⚪ غير متصل بعد</span>
+      </div>
+
+      <div class="btn-row">
+        <button id="btnConnectCar" class="btn primary" type="button">🔌 توصيل شاشة السيارة (USB)</button>
+        <button id="btnDisconnectCar" class="btn danger sm hidden" type="button" style="flex:0 0 auto;min-width:120px;">قطع الاتصال</button>
+      </div>
+
+      <div id="deviceInfoGrid" class="device-grid hidden">
+        <div class="dev-cell"><small>نوع الشاشة</small><b id="devModelTxt">--</b></div>
+        <div class="dev-cell"><small>النظام</small><b id="devAndroidTxt">--</b></div>
+        <div class="dev-cell"><small>مقاس الشاشة</small><b id="devScreenTxt">--</b></div>
+        <div class="dev-cell"><small>حالة إيدو بلس OS</small><b id="devAppStateTxt">--</b></div>
+      </div>
+
+      <div style="margin-top:14px;">
+        <details>
+          <summary>📖 كيف أفعّل وضع ADB وأوصل الكابل بشاشة شانجان؟</summary>
+          <ol class="steps-ol">
+            <li>استخدم <b>كابل USB-A إلى USB-A</b> (أو كابل مع وصلة OTG من جوال أندرويد) واشبكه في منفذ USB البيانات بالسيارة.</li>
+            <li>فعّل <b>وضع تصحيح USB (ADB)</b> من إعدادات المهندس/المطور في شاشة شانجان.</li>
+            <li>اضغط زر <b>«🔌 توصيل شاشة السيارة»</b> أعلاه واختر جهاز السيارة من قائمة Chrome، ثم اضغط <b>موافق (Allow)</b> إذا ظهرت نافذة على شاشة السيارة.</li>
+            <li>بعد التثبيت، ستصلك جميع التحديثات القادمة وتطبيقات الخرائط (مثل Organic Maps) من داخل متجر إيدو بلس السحابي مباشرة بدون كابل أو فلاشة.</li>
+          </ol>
+        </details>
+      </div>
+    </div>
+
+    <!-- الخطوة 2: التثبيت والفتح المباشر على الشاشة -->
+    <div class="card disabled-panel" id="connectedActionsCard">
+      <div class="card-head">
+        <span class="card-title">2️⃣ التثبيت والفتح المباشر على شاشة السيارة</span>
+        <span style="font-size:12px;color:var(--text2);font-weight:700;">إيدو بلس OS فقط</span>
+      </div>
+
+      <div class="btn-row" style="margin-bottom:10px;">
+        <button id="btnInstallApp" class="btn primary" type="button" disabled>📲 تثبيت إيدو بلس OS (v6.2.2) الآن</button>
+        <button id="btnLaunchApp" class="btn launch" type="button" disabled>🚀 فتح إيدو بلس OS على الشاشة الآن</button>
+      </div>
+
+      <label class="opt-row">
+        <input type="checkbox" id="chkAutoOpen" checked />
+        <span>فتح تطبيق إيدو بلس OS تلقائياً على شاشة السيارة فور انتهاء التثبيت وتفعيل الصلاحيات</span>
+      </label>
+
+      <div id="progWrap" class="prog-wrap hidden">
+        <div class="prog-head">
+          <span id="progTxt">جاري التحضير...</span>
+          <span id="progPct" style="color:var(--cyan);">0%</span>
+        </div>
+        <div class="prog-track">
+          <div id="progFill" class="prog-fill"></div>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:14px;">
+        <button id="btnGrantPerms" class="btn sm" type="button" disabled>⚡ تفعيل جميع الصلاحيات تلقائياً (GPS / الظهور / السطوع)</button>
+        <button id="btnUninstallApp" class="btn danger sm" type="button" disabled style="flex:0 0 auto;min-width:155px;">🗑️ إزالة التطبيق</button>
+      </div>
+    </div>
+
+    <!-- سجل التنفيذ المباشر -->
+    <div class="card">
+      <div class="card-head">
+        <span class="card-title">📜 سجل الاتصال والتثبيت المباشر</span>
+      </div>
+      <div id="liveLogBox" class="log-box">
+        <div class="log-line info">جاهز — اشبك كابل USB بشاشة السيارة واضغط «🔌 توصيل شاشة السيارة».</div>
+      </div>
+    </div>
+
+    <!-- ما الجديد في النسخة -->
+    <div class="card">
+      <div class="card-head">
+        <span class="card-title">✨ أبرز مميزات الإصدار الحالي</span>
+      </div>
+      <ul id="latestNotesList" style="margin:0;padding-right:18px;font-size:13px;color:var(--text2);line-height:1.85;">
+        <li>خرائط OpenStreetMap مدمجة في الرئيسية + تنزيل 18 دولة ومدينة للعمل بدون إنترنت.</li>
+        <li>فتح مكيف الوكالة بضغطة زر + راديو مكة المكرمة + أوقات الصلاة + كاميرات ساهر.</li>
+        <li>العودة التلقائية الذكية بعد الصلاحيات + متجر داخلي وتحديثات سحابية بدون فلاشة.</li>
+      </ul>
+    </div>
+
+    <!-- روابط التليجرام والدعم -->
+    <div class="footer-links">
+      <a class="link-tg" href="https://t.me/SKEEDOOD" target="_blank" rel="noopener">📢 قناة التليجرام الرسمية: @SKEEDOOD</a>
+      <a class="link-sup" href="https://creators.sa/edd7j" target="_blank" rel="noopener">💛 دعم المطور اختيارياً</a>
+    </div>
+
+  </div>
+
+  <script src="./webadb.bundle.js"></script>
+</body>
+</html>
