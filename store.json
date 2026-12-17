@@ -2,27 +2,27 @@
   "updated": "2026-12-17",
   "apps": [
     {
-      "id": "eado_plus_os_v670",
+      "id": "eado_plus_os_v671",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v6.7.0 APK)",
-      "desc": "تثبيت وتحديث تطبيق إيدو بلس OS الكامل الخفيف بدون خريطة مدمجة + معرض الداش كام DVR + ربط خرائط هدهد (موقّع بشهادة شانجان)",
-      "version": "6.7.0",
+      "name": "تحديث إيدو بلس OS الكامل (v6.7.1 APK)",
+      "desc": "تثبيت وتحديث تطبيق إيدو بلس OS الكامل + تحسين موضع شريط العودة العائم + ربط خرائط HERE WeGo + معرض الداش كام DVR (موقّع بشهادة شانجان)",
+      "version": "6.7.1",
       "size": "2.4 MB",
       "category": "system",
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
     },
     {
-      "id": "hudhud_maps",
-      "pkg": "sa.hudhud.maps",
-      "name": "خرائط هدهد (HudHud Maps)",
-      "desc": "خرائط وملاحة سعودية وعربية فائقة الدقة مع التنبيهات والسرعات — مدمج بالكامل وموقّع بشهادة شانجان لأندرويد 9 (تثبيت مباشر بدون فلاشة)",
-      "version": "26.29.0",
-      "size": "37.1 MB",
+      "id": "here_wego",
+      "pkg": "com.here.app.maps",
+      "name": "خرائط HERE WeGo (بدون خدمات جوجل)",
+      "desc": "خرائط وملاحة احترافية للسيارات تعمل 100% بدون خدمات جوجل — تدعم تحميل خريطة السعودية أوفلاين، الزحمة الحية، والتوجيه الصوتي العربي (موقّعة بشهادة شانجان)",
+      "version": "4.19.310",
+      "size": "74.4 MB",
       "category": "nav",
       "defaultNav": true,
-      "icon": "img/icon_hudhud.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HudHud_Maps_Changan_Signed.apk"
+      "icon": "img/icon_eadonav.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     }
   ]
 }
