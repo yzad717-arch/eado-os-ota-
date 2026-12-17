@@ -1,40 +1,28 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "apps": [
     {
-      "id": "eado_plus_os_v660",
+      "id": "eado_plus_os_v670",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v6.6.0 APK)",
-      "desc": "تثبيت وتحديث تطبيق إيدو بلس OS الكامل مع الخريطة الحية الأصلية السريعة بـ Java Canvas (مثل StradaOS) + معرض الداش كام DVR (موقّع بشهادة شانجان)",
-      "version": "6.6.0",
+      "name": "تحديث إيدو بلس OS الكامل (v6.7.0 APK)",
+      "desc": "تثبيت وتحديث تطبيق إيدو بلس OS الكامل الخفيف بدون خريطة مدمجة + معرض الداش كام DVR + ربط خرائط هدهد (موقّع بشهادة شانجان)",
+      "version": "6.7.0",
       "size": "2.4 MB",
       "category": "system",
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
     },
     {
-      "id": "organic_maps",
-      "pkg": "app.organicmaps.web",
-      "name": "خرائط أورجانيك (Organic Maps)",
-      "desc": "خرائط وملاحة كاملة بدون إنترنت وتوجيه صوتي عربي — متوافقة 100% مع أندرويد 9 بدون خدمات جوجل وموقّعة بشهادة شانجان",
-      "version": "2026.12.02",
-      "size": "49.9 MB",
+      "id": "hudhud_maps",
+      "pkg": "sa.hudhud.maps",
+      "name": "خرائط هدهد (HudHud Maps)",
+      "desc": "خرائط وملاحة سعودية وعربية فائقة الدقة مع التنبيهات والسرعات — مدمج بالكامل وموقّع بشهادة شانجان لأندرويد 9 (تثبيت مباشر بدون فلاشة)",
+      "version": "26.29.0",
+      "size": "37.1 MB",
       "category": "nav",
       "defaultNav": true,
-      "icon": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/icon_organicmaps.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/OrganicMaps_Changan_Signed.apk"
-    },
-    {
-      "id": "eado_nav_2024",
-      "pkg": "com.eado.navhud",
-      "name": "خرائط إيدو بلس (EadoNav 2024)",
-      "desc": "تطبيق الملاحة والخرائط الموقّع لشاشة شانجان إيدو بلس — يُفعّل كملاحة افتراضية في الرئيسية",
-      "version": "3.1.1",
-      "size": "0.3 MB",
-      "category": "nav",
-      "defaultNav": true,
-      "icon": "img/icon_eadonav.png",
-      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoNav_2024_Signed.apk"
+      "icon": "img/icon_hudhud.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HudHud_Maps_Changan_Signed.apk"
     }
   ]
 }
