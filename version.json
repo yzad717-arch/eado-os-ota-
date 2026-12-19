@@ -1,13 +1,13 @@
 {
-  "versionCode": 81,
-  "version": "6.8.6",
+  "versionCode": 83,
+  "version": "6.8.8",
   "date": "2026-12-19",
-  "title": "إعادة ميزة فحص تطبيقات الوكالة المخفية",
+  "title": "خرائط قوقل (موقع) + تجربة الشاشة المقسومة",
   "changelog": [
-    "إضافة قسم «تطبيقات الوكالة المخفية (بدون أيقونة)» مع زر «فحص الشاشة» في صفحة التطبيقات.",
+    "إضافة زر في الصفحة الرئيسية يفتح HERE WeGo في شاشة مقسومة بجانب إيدو بلس (تجريبي).",
     "يشمل زر المكيف الأيقوني + إخلاء المسؤولية + الشريط السفلي الكبير + دعم داش كام EVT/ACC_*.ts."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "b292578f4a23d2209a280625590dbf8719bf9ff9f75777b00a0c5480fc5b67f9",
+  "zipSha256": "bc41295c91f84dd8a3db5ed23ae05100632e9fa3a4604c0d82d622e1bc4363f0",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
