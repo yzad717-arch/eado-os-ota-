@@ -1,13 +1,14 @@
 {
-  "versionCode": 83,
-  "version": "6.8.8",
-  "date": "2026-12-19",
-  "title": "خرائط قوقل (موقع) + تجربة الشاشة المقسومة",
+  "versionCode": 84,
+  "version": "6.9.0",
+  "date": "2026-12-20",
+  "title": "دمج خريطة أصلية مفتوحة المصدر (osmdroid) داخل إيدو بلس OS",
   "changelog": [
-    "إضافة زر في الصفحة الرئيسية يفتح HERE WeGo في شاشة مقسومة بجانب إيدو بلس (تجريبي).",
-    "يشمل زر المكيف الأيقوني + إخلاء المسؤولية + الشريط السفلي الكبير + دعم داش كام EVT/ACC_*.ts."
+    "دمج محرك الخرائط الأصلي osmdroid 6.1.18 (Apache 2.0) مباشرة داخل ملف التطبيق دون تثبيت تطبيق خارجي.",
+    "دعم خرائط OpenStreetMap/Carto/ArcGIS مع تنزيل 18 مدينة/دولة دون نت + حفظ تلقائي بالكاش.",
+    "موقع GPS حي بسهم سيارة، تدوير حسب الاتجاه، إمالة 3D، وضع ليلي/نهاري، بحث Nominatim، أماكن قريبة (بنزين/مطاعم/مساجد/صيدلية)، وحفظ البيت والعمل مع الملاحة في HERE WeGo."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "bc41295c91f84dd8a3db5ed23ae05100632e9fa3a4604c0d82d622e1bc4363f0",
+  "zipSha256": "16668d7350f5f981c7c2ff848b0a48e265297a993173f348736ded1f4f201483",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
