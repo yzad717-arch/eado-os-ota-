@@ -23,32 +23,6 @@
       "defaultNav": true,
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
-    },
-    {
-      "id": "google_services_framework",
-      "pkg": "com.google.android.gsf",
-      "name": "1. إطار خدمات قوقل (Google Services Framework)",
-      "desc": "تجريبي ومتقدم — يُثبّت أولاً قبل Google Play Services. يتطلب رمز تثبيت، ولا يمكن حذفه إلا بإعادة ضبط المصنع.",
-      "version": "9-6957767",
-      "size": "4.6 MB",
-      "category": "system",
-      "requirePin": "2025",
-      "pinHint": "الخطوة 1 من 2: يُثبّت هذا التطبيق أولاً قبل Google Play Services. أدخل رمز الحماية للمتابعة (لا يُحذف إلا بإعادة ضبط المصنع).",
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/GoogleServicesFramework-aligned-signed.apk"
-    },
-    {
-      "id": "google_play_services",
-      "pkg": "com.google.android.gms",
-      "name": "2. خدمات قوقل بلاي (Google Play Services)",
-      "desc": "تجريبي ومتقدم — يُثبّت ثانياً بعد Google Services Framework. يتطلب رمز تثبيت، ولا يمكن حذفه إلا بإعادة ضبط المصنع.",
-      "version": "26.50.31",
-      "size": "271.1 MB",
-      "category": "system",
-      "requirePin": "2025",
-      "pinHint": "الخطوة 2 من 2: تأكد من تثبيت Google Services Framework أولاً. أدخل رمز الحماية للمتابعة (حجم الملف 271 MB ولا يُحذف إلا بإعادة ضبط المصنع).",
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/GooglePlayServices-aligned-signed.apk"
     }
   ]
 }
