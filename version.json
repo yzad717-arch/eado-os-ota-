@@ -1,13 +1,15 @@
 {
-  "versionCode": 85,
-  "version": "6.9.1",
+  "versionCode": 86,
+  "version": "7.0.0",
   "date": "2026-12-20",
-  "title": "تحديث المتجر: إضافة خدمات قوقل (GSF + GMS) مع حماية برمز تثبيت",
+  "title": "الإصدار الكبير v7.0.0: كمبيوتر الرحلات + مركز Gemini AI + 3 واجهات جديدة + مؤشر عدم الاتصال",
   "changelog": [
-    "إضافة Google Services Framework و Google Play Services إلى متجر إيدو بلس مع حماية التثبيت برمز سري (لوحة أرقام لمسية).",
-    "يشمل الخريطة المدمجة الأصلية (osmdroid Apache 2.0) بدون نت + بحث + أماكن قريبة + ملاحة HERE WeGo."
+    "كمبيوتر الرحلات التلقائي (Trip Logger) مع زر تفعيل + الربط التلقائي بعداد الزيت والصيانة + تحليل الرحلات بـ Gemini AI.",
+    "مركز إعدادات Gemini AI الخاص في الإعدادات (تصميم بطل) باستخدام Interactions API v1 الآمن والنماذج المعتمدة (gemini-4-hydrogen / gemini-3.5-flash-lite / gemini-4-neon / gemini-4-carbon).",
+    "إضافة 3 واجهات رئيسية جديدة سريعة الاستجابة: واجهة الملاحة الذكية 🧭 + قمرة الرحلات والسرعة 🏁 + الفخامة الليلية التنفيذية 🌌 (9 واجهات إجمالاً).",
+    "إضافة مؤشر «لا يوجد اتصال بالإنترنت» في الشريط العلوي والمتجر وAI، وتبسيط صفحتي المتجر والتطبيقات، وتحديثات أمان شاملة."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "3082c9adbf66554b8ab7bd247cb5f27156a9d2c74f877ecd8e73edfd7d4fc2a0",
+  "zipSha256": "151268f698d244e66c18c65bca9eebcb747ed19f43ced46906bb9e0fce65f0fb",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }

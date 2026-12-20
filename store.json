@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v691",
+      "id": "eado_plus_os_v700",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v6.9.1 APK)",
-      "desc": "يتضمن الخريطة المدمجة الأصلية (osmdroid Apache 2.0) بدون نت + المتجر المحمي برمز + ملاحة HERE WeGo",
-      "version": "6.9.1",
+      "name": "تحديث إيدو بلس OS الكامل (v7.0.0 APK)",
+      "desc": "الإصدار الكبير v7.0.0 — كمبيوتر الرحلات التلقائي + مركز Gemini AI + 3 واجهات جديدة (منها الملاحة) + الخريطة المدمجة + مؤشر عدم الاتصال",
+      "version": "7.0.0",
       "size": "2.9 MB",
       "category": "system",
       "icon": "img/app_icon.png",
