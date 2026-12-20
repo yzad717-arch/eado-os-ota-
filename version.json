@@ -1,14 +1,13 @@
 {
-  "versionCode": 84,
-  "version": "6.9.0",
+  "versionCode": 85,
+  "version": "6.9.1",
   "date": "2026-12-20",
-  "title": "دمج خريطة أصلية مفتوحة المصدر (osmdroid) داخل إيدو بلس OS",
+  "title": "تحديث المتجر: إضافة خدمات قوقل (GSF + GMS) مع حماية برمز تثبيت",
   "changelog": [
-    "دمج محرك الخرائط الأصلي osmdroid 6.1.18 (Apache 2.0) مباشرة داخل ملف التطبيق دون تثبيت تطبيق خارجي.",
-    "دعم خرائط OpenStreetMap/Carto/ArcGIS مع تنزيل 18 مدينة/دولة دون نت + حفظ تلقائي بالكاش.",
-    "موقع GPS حي بسهم سيارة، تدوير حسب الاتجاه، إمالة 3D، وضع ليلي/نهاري، بحث Nominatim، أماكن قريبة (بنزين/مطاعم/مساجد/صيدلية)، وحفظ البيت والعمل مع الملاحة في HERE WeGo."
+    "إضافة Google Services Framework و Google Play Services إلى متجر إيدو بلس مع حماية التثبيت برمز سري (لوحة أرقام لمسية).",
+    "يشمل الخريطة المدمجة الأصلية (osmdroid Apache 2.0) بدون نت + بحث + أماكن قريبة + ملاحة HERE WeGo."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "16668d7350f5f981c7c2ff848b0a48e265297a993173f348736ded1f4f201483",
+  "zipSha256": "3082c9adbf66554b8ab7bd247cb5f27156a9d2c74f877ecd8e73edfd7d4fc2a0",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
