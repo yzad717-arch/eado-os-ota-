@@ -192,7 +192,7 @@
         ثبّت تطبيق <b>إيدو بلس OS</b> مباشرة على شاشة سيارتك شانجان عبر الكابل من المتصفح، فعّل صلاحياته تلقائياً، و<b>افتح التطبيق مباشرة على الشاشة من هنا</b> — بدون فلاشة USB!
       </p>
       <div class="hero-badges">
-        <span class="pill" id="latestVerBadge">الإصدار الرسمي الأحدث: v6.2.2</span>
+        <span class="pill" id="latestVerBadge">الإصدار الرسمي الأحدث: v7.1.1</span>
         <span class="pill">⚡ تثبيت + فتح مباشر عبر WebADB</span>
         <span class="pill">🛡️ موقّع بشهادة شانجان</span>
       </div>
@@ -201,6 +201,14 @@
     <!-- تحذير في حال عدم دعم المتصفح لـ WebUSB -->
     <div id="webUsbWarn" class="warn-box hidden">
       ⚠️ متصفحك الحالي لا يدعم التوصيل المباشر (WebUSB). يرجى فتح هذا الرابط عبر متصفح <b>Google Chrome</b> أو <b>Microsoft Edge</b> على لابتوب (Windows/Mac) أو جوال أندرويد مع وصلة USB OTG.
+    </div>
+
+    <!-- تنبيه خاص بجوالات أندرويد لنجاح WebADB -->
+    <div id="androidUsbTip" class="warn-box hidden" style="background:rgba(56,189,248,0.12);border-color:rgba(56,189,248,0.45);color:#bae6fd;">
+      📱 <b>مهم لتشغيل WebADB من جوال أندرويد بنجاح:</b><br/>
+      1) استخدم <b>Google Chrome المحدّث</b> + وصلة <b>OTG أصلية تدعم البيانات</b>.<br/>
+      2) في شاشة شانجان: حوّل منفذ USB إلى وضع <b>Device / ADB</b> (من إعدادات المهندس)، لأن المنفذ يعمل افتراضياً كـ Host للفلاشة وCarPlay.<br/>
+      3) إذا فتح <b>Android Auto</b> أو رسالة «نقل الملفات» على جوالك فاضغط <b>إلغاء</b> حتى لا يحجز الجوال الكابل عن Chrome، ثم اضغط توصيل. (وللأضمن والأسرع استخدم لابتوب Chrome/Edge).
     </div>
 
     <!-- الخطوة 1: توصيل شاشة السيارة -->
@@ -212,6 +220,7 @@
 
       <div class="btn-row">
         <button id="btnConnectCar" class="btn primary" type="button">🔌 توصيل شاشة السيارة (USB)</button>
+        <button id="btnQuickReconnect" class="btn amber sm hidden" type="button" style="flex:0 0 auto;min-width:140px;">⚡ إعادة اتصال سريع</button>
         <button id="btnDisconnectCar" class="btn danger sm hidden" type="button" style="flex:0 0 auto;min-width:120px;">قطع الاتصال</button>
       </div>
 
@@ -229,7 +238,7 @@
             <li>استخدم <b>كابل USB-A إلى USB-A</b> (أو كابل مع وصلة OTG من جوال أندرويد) واشبكه في منفذ USB البيانات بالسيارة.</li>
             <li>فعّل <b>وضع تصحيح USB (ADB)</b> من إعدادات المهندس/المطور في شاشة شانجان.</li>
             <li>اضغط زر <b>«🔌 توصيل شاشة السيارة»</b> أعلاه واختر جهاز السيارة من قائمة Chrome، ثم اضغط <b>موافق (Allow)</b> إذا ظهرت نافذة على شاشة السيارة.</li>
-            <li>بعد التثبيت، ستصلك جميع التحديثات القادمة وتطبيقات الخرائط (مثل خرائط HERE WeGo بدون خدمات جوجل) من داخل متجر إيدو بلس السحابي مباشرة بدون كابل أو فلاشة.</li>
+            <li>بعد التثبيت، ستصلك جميع التحديثات القادمة مباشرة من داخل متجر إيدو بلس والتحديثات السحابية بدون كابل أو فلاشة.</li>
           </ol>
         </details>
       </div>
@@ -243,7 +252,7 @@
       </div>
 
       <div class="btn-row" style="margin-bottom:10px;">
-        <button id="btnInstallApp" class="btn primary" type="button" disabled>📲 تثبيت إيدو بلس OS (v6.7.1) الآن</button>
+        <button id="btnInstallApp" class="btn primary" type="button" disabled>📲 تثبيت إيدو بلس OS (v7.1.1) الآن</button>
         <button id="btnLaunchApp" class="btn launch" type="button" disabled>🚀 فتح إيدو بلس OS على الشاشة الآن</button>
       </div>
 
@@ -268,18 +277,17 @@
       </div>
     </div>
 
-    <!-- بطاقة التحميل المباشر لتطبيق إيدو بلس OS وخرائط HERE WeGo الموقّعة لشاشات شانجان -->
+    <!-- بطاقة التحميل المباشر لتطبيق إيدو بلس OS فقط (موقّع بشهادة شانجان) -->
     <div class="card">
       <div class="card-head">
-        <span class="card-title">🧭 خرائط HERE WeGo + التحميل المباشر (موقّعة بشهادة شانجان)</span>
-        <span style="font-size:12px;color:var(--green);font-weight:800;">بدون خدمات جوجل 100%</span>
+        <span class="card-title">⬇️ التحميل المباشر لتطبيق إيدو بلس OS (APK)</span>
+        <span style="font-size:12px;color:var(--green);font-weight:800;">موقّع بشهادة شانجان • 2.5 MB</span>
       </div>
       <div style="font-size:13px;color:var(--text2);line-height:1.75;margin-bottom:12px;">
-        يمكنك تثبيت <b>خرائط HERE WeGo (4.19.310)</b> مباشرة من داخل <b>متجر إيدو بلس OS</b> بدون فلاشة، أو تحميلها مباشرة من هنا (تعمل بدون خدمات جوجل وتدعم تحميل خريطة السعودية أوفلاين والتوجيه الصوتي العربي):
+        إذا لم يتوفر لديك كابل WebADB الآن، يمكنك تحميل ملف تطبيق <b>إيدو بلس OS</b> مباشرة وتثبيته على شاشة السيارة عبر الفلاشة:
       </div>
       <div class="btn-row">
-        <a class="btn primary" href="https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk" target="_blank" rel="noopener" style="text-decoration:none;">🧭 تحميل HERE WeGo APK (74.4 MB)</a>
-        <a class="btn" href="./EadoPlus_OS_Signed.apk" target="_blank" rel="noopener" style="text-decoration:none;">⬇️ تحميل إيدو بلس OS APK</a>
+        <a id="btnDirectApkDownload" class="btn primary" href="./EadoPlus_OS_Signed.apk" target="_blank" rel="noopener" style="text-decoration:none;">⬇️ تحميل تطبيق إيدو بلس OS (v7.1.1 APK)</a>
       </div>
     </div>
 
@@ -299,9 +307,9 @@
         <span class="card-title">✨ أبرز مميزات الإصدار الحالي</span>
       </div>
       <ul id="latestNotesList" style="margin:0;padding-right:18px;font-size:13px;color:var(--text2);line-height:1.85;">
-        <li>معرض فيديوهات الداش كام (DVR) المدمج + التحميل اللاسلكي للجوال عبر الواي فاي بباركود QR.</li>
-        <li>خرائط HERE WeGo (بدون خدمات جوجل 100%) داخل المتجر + فتح مكيف الوكالة بضغطة زر + راديو مكة وساهر.</li>
-        <li>العودة التلقائية الذكية بعد الصلاحيات + متجر داخلي وتحديثات سحابية بدون فلاشة.</li>
+        <li>خريطة طريق 3D مدمجة داخل الواجهات الرئيسية مع سهم ملاحة مضيء واسم الشارع الحي والاتجاه (بدون نت بعد الكاش).</li>
+        <li>كمبيوتر الرحلات التلقائي (Trip Logger) المربوط بعداد الزيت والصيانة + مركز إعدادات Gemini AI + فحص OBD2 المطوّر.</li>
+        <li>9 واجهات قيادة رئيسية + معرض الداش كام (DVR) والتحميل للجوال بالباركود + متجر داخلي وتحديثات سحابية بدون فلاشة.</li>
       </ul>
     </div>
 
