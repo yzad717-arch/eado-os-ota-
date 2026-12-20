@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v713",
+      "id": "eado_plus_os_v714",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.1.3 APK)",
-      "desc": "تصميم جديد لمركز الإعدادات (Vehicle Centre) ومركز التطبيقات (Application Center) بأسلوب سيارات شانجان الفاخرة",
-      "version": "7.1.3",
+      "name": "تحديث إيدو بلس OS الكامل (v7.1.4 APK)",
+      "desc": "تطوير زر المكيف التوربيني الفاخر + تبسيط الشريط السفلي وإخفاء محفظة الأوراق من الإعدادات",
+      "version": "7.1.4",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
