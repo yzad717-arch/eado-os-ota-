@@ -1,13 +1,12 @@
 {
-  "versionCode": 102,
-  "version": "7.2.2",
+  "versionCode": 103,
+  "version": "7.2.3",
   "date": "2026-12-21",
-  "title": "فاحص إشارات وبث شاشة الوكالة (بدون OBD — قراءة فقط 100%)",
+  "title": "إصلاح ربط فاحص إشارات شاشة الوكالة (PlusBridge)",
   "changelog": [
-    "إضافة فاحص ومراقب بث وإشارات شاشة الوكالة (OemCarSignalMonitor) لقراءة حالة النور، القير والريوس، وخصائص وحزم شانجان بدون قطعة OBD وبوضع القراءة فقط الآمن 100%.",
-    "إضافة خيار تبديل الوضع الليلي تلقائياً مع إشارة نور السيارة + زر نسخ تقرير الفحص من قائمة النظام في مركز الإعدادات."
+    "إصلاح ربط واجهة فحص إشارات وبث شاشة الوكالة مع الجسر الأصلي (PlusBridge) ليعمل الفحص الحقيقي فوراً على شاشة شانجان عبر التحديث السحابي."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "0761c2a6bb1d53481789ea92435dbf7795b0659bc7759f79e44ebbf7c8c78acd",
+  "zipSha256": "0f283612aaab766e971002db1364f7d2236c7c150fce9f2baa901ecc1502c0a8",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
