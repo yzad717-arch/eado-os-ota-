@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v724",
+      "id": "eado_plus_os_v725",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.2.4 APK)",
-      "desc": "فاحص إشارات وبث شاشة الوكالة مع نافذة التقرير الكامل + الزر العائم الشفاف (AssistiveTouch)",
-      "version": "7.2.4",
+      "name": "تحديث إيدو بلس OS الكامل (v7.2.5 APK)",
+      "desc": "محرك قراءة حساسات السيارة الرسمي Android Car API (بدون OBD — قراءة فقط 100%) + الزر العائم الشفاف (AssistiveTouch)",
+      "version": "7.2.5",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",

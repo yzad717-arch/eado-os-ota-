@@ -1,12 +1,13 @@
 {
-  "versionCode": 104,
-  "version": "7.2.4",
+  "versionCode": 105,
+  "version": "7.2.5",
   "date": "2026-12-21",
-  "title": "عرض التقرير الكامل لإشارات شاشة الوكالة بنافذة واضحة",
+  "title": "محرك قراءة حساسات السيارة الرسمي Android Car API (بدون OBD)",
   "changelog": [
-    "إضافة نافذة عرض التقرير الكامل لإشارات وحزم شاشة الوكالة بخط واضح وكبير لتسهيل القراءة والتصوير بدون الحاجة للنسخ."
+    "إضافة محرك AndroidCarBridge الرسمي (قراءة فقط 100%) للاتصال بخدمة com.android.car على شاشة شانجان وقراءة السرعة، RPM، القير، الجلنط، الممشى، البنزين، الحرارة الخارجية، والخصائص المتاحة بدون قطعة OBD.",
+    "إضافة لوحة قراءات حية لحساسات السيارة وزر تفعيل الصلاحيات وعرض خصائص VHAL بالكامل في نافذة التقرير."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "25a6727c98d22d469d155eabd755a3337c6eac29efc82522cf726d5bc3f0851b",
+  "zipSha256": "e0bc09296b5766e147ddbea920457bc3ba64d8da1b1436d65b23b95adc99b5f7",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
