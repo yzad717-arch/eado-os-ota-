@@ -1,12 +1,12 @@
 {
-  "versionCode": 103,
-  "version": "7.2.3",
+  "versionCode": 104,
+  "version": "7.2.4",
   "date": "2026-12-21",
-  "title": "إصلاح ربط فاحص إشارات شاشة الوكالة (PlusBridge)",
+  "title": "عرض التقرير الكامل لإشارات شاشة الوكالة بنافذة واضحة",
   "changelog": [
-    "إصلاح ربط واجهة فحص إشارات وبث شاشة الوكالة مع الجسر الأصلي (PlusBridge) ليعمل الفحص الحقيقي فوراً على شاشة شانجان عبر التحديث السحابي."
+    "إضافة نافذة عرض التقرير الكامل لإشارات وحزم شاشة الوكالة بخط واضح وكبير لتسهيل القراءة والتصوير بدون الحاجة للنسخ."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "0f283612aaab766e971002db1364f7d2236c7c150fce9f2baa901ecc1502c0a8",
+  "zipSha256": "25a6727c98d22d469d155eabd755a3337c6eac29efc82522cf726d5bc3f0851b",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
