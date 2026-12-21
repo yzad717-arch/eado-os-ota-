@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v721",
+      "id": "eado_plus_os_v722",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.2.1 APK)",
-      "desc": "الزر العائم الشفاف (AssistiveTouch) فوق شاشة الوكالة مع الانجذاب للحافة وأنيميشن الفتح السلس + كل ميزات v7.2.0",
-      "version": "7.2.1",
+      "name": "تحديث إيدو بلس OS الكامل (v7.2.2 APK)",
+      "desc": "فاحص إشارات وبث شاشة الوكالة (بدون OBD) + الزر العائم الشفاف (AssistiveTouch) مع الانجذاب للحافة وأنيميشن الفتح السلس",
+      "version": "7.2.2",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
