@@ -1,12 +1,13 @@
 {
-  "versionCode": 98,
-  "version": "7.1.8",
+  "versionCode": 99,
+  "version": "7.1.9",
   "date": "2026-12-21",
-  "title": "إضافة اختصار «ثمانية» السريع داخل مركز التطبيقات",
+  "title": "أيقونات تطبيقات حقيقية لليوتيوب وثمانية وشاهد + متصفح ويب احترافي بمانع إعلانات",
   "changelog": [
-    "إضافة زر اختصار «ثمانية» (thmanyah.com) في شريط الوصول السريع داخل مركز التطبيقات بجانب YouTube وشاهد لفتح البودكاست والمنصة مباشرة بدون خدمات جوجل."
+    "تحويل اختصارات الويب والوصول السريع (YouTube، ثمانية، شاهد، خرائط قوقل، HERE WeGo، CarPlay، Android Auto، الموسيقى) إلى أيقونات تطبيقات مربعة ناعمة بأسلوب Application Center.",
+    "تطوير المتصفح المدمج بشريط علوي احترافي، زر إخفاء الشريط لوضع التطبيق الكامل، اختصارات ثمانية وخرائط قوقل، ومانع إعلانات مدمج خفيف."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "e66e46ba3161fe2577432066e6093aa9e78bd4f8fe4ec62e8857ee468c7e1648",
+  "zipSha256": "9acda3ab92bbb8f424fb71f467484faed9119f9138ae5be14455742fa66ecb2c",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
