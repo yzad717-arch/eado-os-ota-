@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v727",
+      "id": "eado_plus_os_v728",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.2.7 APK)",
-      "desc": "ضبط طلب صلاحية CAR_SPEED وقت التشغيل + قراءة الحساسات بعد onServiceConnected فقط + تسجيل Logcat (EadoCarAPI)",
-      "version": "7.2.7",
+      "name": "تحديث إيدو بلس OS الكامل (v7.2.8 APK)",
+      "desc": "إصلاح عرض نتيجة فحص حساسات السيارة فوراً + طلب CAR_SPEED وقت التشغيل + تسجيل Logcat (EadoCarAPI)",
+      "version": "7.2.8",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",

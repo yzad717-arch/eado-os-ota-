@@ -1,13 +1,12 @@
 {
-  "versionCode": 107,
-  "version": "7.2.7",
+  "versionCode": 108,
+  "version": "7.2.8",
   "date": "2026-12-22",
-  "title": "ضبط طلب CAR_SPEED وقت التشغيل، القراءة بعد onServiceConnected، وتسجيل Logcat",
+  "title": "إصلاح تعليق عبارة «جاري الفحص» في صندوق نتيجة فحص حساسات السيارة",
   "changelog": [
-    "طلب صلاحيات android.car (بما فيها CAR_SPEED) تلقائياً وقت التشغيل ومعالجة onRequestPermissionsResult.",
-    "فرض قراءة حساسات Android Car API بعد onServiceConnected فقط مع تسجيل كامل الحالات والأخطاء في Logcat تحت وسم EadoCarAPI."
+    "إصلاح خطأ دالة escapeHtml في عرض نتيجة الفحص المباشر داخل بطاقة حساسات السيارة بحيث تظهر النتيجة والتشخيص فوراً دون تعليق."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "78ef63d2914d9af832ab3ef507a604b571f429b8199e1308799d1aa736bc2e12",
+  "zipSha256": "1362aebddf850cefa333b3ef12b5a388215540d00aac6e5e6c2be661887fb87d",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
