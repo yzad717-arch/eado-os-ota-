@@ -2,11 +2,11 @@
   "updated": "2026-12-20",
   "apps": [
     {
-      "id": "eado_plus_os_v726",
+      "id": "eado_plus_os_v727",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.2.6 APK)",
-      "desc": "توسعة Android Car API (HVAC / Cabin / Vendor + تشخيص خدمات شانجان) + الزر العائم الشفاف",
-      "version": "7.2.6",
+      "name": "تحديث إيدو بلس OS الكامل (v7.2.7 APK)",
+      "desc": "ضبط طلب صلاحية CAR_SPEED وقت التشغيل + قراءة الحساسات بعد onServiceConnected فقط + تسجيل Logcat (EadoCarAPI)",
+      "version": "7.2.7",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
