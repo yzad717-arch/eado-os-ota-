@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v7314",
+      "id": "eado_plus_os_v740",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.3.14 APK)",
-      "desc": "الفاحص المتخصص لاستخراج أكواد زاوية الدركسون (EPS 785) وضغط الكفرات (BCM 700) والميزان (ABS/ESP 780)",
-      "version": "7.3.14",
+      "name": "تحديث إيدو بلس OS الكامل (v7.4.0 APK)",
+      "desc": "زاوية الدركسون الحية والميزان (EPS 785) + سرعة الكفرات الأربعة (ABS 780) + حرارة وحماية القير 7DCT (TCU 7E1) + سرعة OBD2 كل ربع ثانية",
+      "version": "7.4.0",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
