@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "version": "7.5.0",
+  "versionCode": 135,
+  "version": "7.5.1",
   "date": "2026-12-23",
   "title": "الوضع الذكي للقير P / R / N / D بالذكاء الاصطناعي والحساسات (يعمل حتى بدون OBD2)",
   "changelog": [
@@ -9,6 +9,6 @@
     "إمكانية الضغط على حرف القير في الشريط العلوي لمعرفة الوضع النشط (OBD2 حقيقي أم تقدير ذكي AI)."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "338479b92ef651dead92499cc1410a4ae593e757890e05dc314672cc54c7b9b0",
+  "zipSha256": "464b45ac692359571c8916fae01932fbdee47ad18fc18bc0fd5896fbc99a2016",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
