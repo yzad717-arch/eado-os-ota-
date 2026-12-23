@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v747",
+      "id": "eado_plus_os_v748",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.4.7 APK)",
-      "desc": "تطوير صفحة التحكم من الجوال (PWA للشاشة الرئيسية بدون باركود + رفع خلفية من جوالك) + محرك السرعة النظامية عالي الدقة",
-      "version": "7.4.7",
+      "name": "تحديث إيدو بلس OS الكامل (v7.4.8 APK)",
+      "desc": "تحديث الأمان الشامل (10/10): رمز حماية لريموت الجوال + network_security_config + محرك السرعة الدقيق + صفحة الجوال PWA",
+      "version": "7.4.8",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
