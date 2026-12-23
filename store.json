@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v7311",
+      "id": "eado_plus_os_v7312",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.3.11 APK)",
-      "desc": "إصلاح اتصال وقراءة قطعة KONNWEI BT 5.2 (تجربة قنوات BLE تلقائياً + التحقق الحقيقي من ELM327 + التحويل التلقائي للكلاسيكي) + سرعة 4Hz",
-      "version": "7.3.11",
+      "name": "تحديث إيدو بلس OS الكامل (v7.3.12 APK)",
+      "desc": "إصلاح عدم ظهور قراءات KONNWEI BT 5.2 (قفل بروتوكول CAN 11/500 المباشر ATSP6 + 0100 ودعم AE00 BLE) + سرعة 4Hz + فاحص الكفرات والميزان",
+      "version": "7.3.12",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",

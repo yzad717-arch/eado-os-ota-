@@ -1,14 +1,14 @@
 {
-  "versionCode": 120,
-  "version": "7.3.11",
+  "versionCode": 121,
+  "version": "7.3.12",
   "date": "2026-12-23",
-  "title": "إصلاح اتصال وقراءة قطعة KONNWEI BT 5.2 (BLE GATT) مع تجربة القنوات والمسار الكلاسيكي تلقائياً",
+  "title": "إصلاح عدم ظهور قراءات KONNWEI BT 5.2 (قفل بروتوكول شانجان ATSP6 + 0100 ودعم AE00 BLE)",
   "changelog": [
-    "التحقق الحقيقي من استجابة شريحة ELM327 (ATI/ATRV/ATZ) قبل عرض «متصل OBD2» ومنع ظهور القراءات صفراً.",
-    "دعم تجربة جميع أزواج خصائص BLE (Write/Notify/Indicate) ونمطي الكتابة (DEFAULT و NO_RESPONSE) وطلب أولوية اتصال عالية لقطع KONNWEI BT 5.2.",
-    "تحويل تلقائي إلى المسار الكلاسيكي (SPP + Auto-PIN 1234/0000) إذا بقيت قناة BLE صامتة."
+    "تثبيت بروتوكول شانجان CAN 11/500 مباشرة (ATSP6 + 0100) مع بديل بحث تلقائي بمهلة 5 ثوانٍ لمنع مقاطعة SEARCHING... بـ STOPPED في قطع ELM327 v1.5 الحقيقية مثل KONNWEI BT 5.2.",
+    "إضافة دعم خدمة BLE 5.2 القياسية 0000AE00 إلى جانب FFF0 و FFE0، مع قراءة فولت البطارية ATRV فور الاتصال.",
+    "رفع مهلة قراءة BLE إلى 300ms مع الحفاظ على وتيرة تحديث السرعة كل ربع ثانية (4Hz)."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "db83bb087457430a82f5be665243b74e0a51017d0f03da71dd0a71a4e5e23ba6",
+  "zipSha256": "5d6885ff480cd0e35180b82f6ad79d66e7a937e4b3ab93eb7bdad6aab58e97f1",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
