@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v748",
+      "id": "eado_plus_os_v749",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.4.8 APK)",
-      "desc": "تحديث الأمان الشامل (10/10): رمز حماية لريموت الجوال + network_security_config + محرك السرعة الدقيق + صفحة الجوال PWA",
-      "version": "7.4.8",
+      "name": "تحديث إيدو بلس OS الكامل (v7.4.9 APK)",
+      "desc": "نظام إشعارات وبث المالك لجميع السيارات (Broadcast) + تحصين الأمان 10/10 + ريموت الجوال PWA + محرك السرعة الدقيق",
+      "version": "7.4.9",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
