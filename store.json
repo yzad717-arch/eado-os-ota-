@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v7312",
+      "id": "eado_plus_os_v7313",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.3.12 APK)",
-      "desc": "إصلاح عدم ظهور قراءات KONNWEI BT 5.2 (قفل بروتوكول CAN 11/500 المباشر ATSP6 + 0100 ودعم AE00 BLE) + سرعة 4Hz + فاحص الكفرات والميزان",
-      "version": "7.3.12",
+      "name": "تحديث إيدو بلس OS الكامل (v7.3.13 APK)",
+      "desc": "الفاحص العميق (المرحلة 2): استخراج أكواد الكفرات (BCM 700) والميزان (ABS/ESP 780) والقير الحقيقي (7E1/7C0) مع KONNWEI BT 5.2",
+      "version": "7.3.13",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
