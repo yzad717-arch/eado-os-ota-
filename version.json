@@ -1,13 +1,14 @@
 {
-  "versionCode": 140,
-  "version": "7.5.6",
+  "versionCode": 141,
+  "version": "7.5.7",
   "date": "2026-12-24",
-  "title": "تشخيص دقيق لخدمات android.car المتصلة (سبب prop=false و cabin=false + قائمة Car.*_SERVICE)",
+  "title": "تنظيف الواجهة وتسريع التطبيق + تغيير زر الصيانة إلى «سيارتي» + زر المكيف بتصميم الوكالة",
   "changelog": [
-    "تسجيل السبب الدقيق لإرجاع property/cabin قيمة NULL داخل android.car المتصل فعلياً بشاشة شانجان.",
-    "استعراض جميع خدمات android.car.Car (*_SERVICE) وتجربة hvac و vendor_extension و info و sensor."
+    "حذف أزرار الدريشة والفحص غير المسموحة من نظام الوكالة وإزالة اتصال android.car البطيء عند التشغيل لتسريع فتح التطبيق.",
+    "تقليل استهلاك المعالج في الحلقات الدورية وإيقافها تلقائياً عند إخفاء الشاشة لسرعة استجابة فائقة.",
+    "تغيير اسم زر «الصيانة» في الشريط السفلي إلى «سيارتي»، وتصميم زر المكيف بشكل أنيق ونقي يشبه طبلون وكالة شانجان."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "16b30e9cc6541078c201ffe16b901757cd36ec86b414aa7e6884ad3384476ca5",
+  "zipSha256": "c701466d1fff3c83c1dd5d11f5e090c460be0db22675d3492325330b501061ad",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
