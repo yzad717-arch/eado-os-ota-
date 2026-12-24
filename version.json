@@ -1,14 +1,13 @@
 {
-  "versionCode": 139,
-  "version": "7.5.5",
+  "versionCode": 140,
+  "version": "7.5.6",
   "date": "2026-12-24",
-  "title": "تفعيل اتصال android.car لأندرويد 9 (API 28) + صلاحية CONTROL_CAR_WINDOWS لفتح وإغلاق الدريشة",
+  "title": "تشخيص دقيق لخدمات android.car المتصلة (سبب prop=false و cabin=false + قائمة Car.*_SERVICE)",
   "changelog": [
-    "إصلاح استدعاء android.car.Car لأندرويد 9 عبر Car.createCar(Context, ServiceConnection) والاتصال الدائم بـ CarPropertyManager و CarCabinManager.",
-    "إضافة صلاحية android.car.permission.CONTROL_CAR_WINDOWS في Manifest لتمكين التحكم المباشر بالنوافذ بشهادة شانجان.",
-    "تطوير فاحص النوافذ لعرض خصائص WINDOW في السيارة والخدمات المصدّرة داخل platformservice و aiassist."
+    "تسجيل السبب الدقيق لإرجاع property/cabin قيمة NULL داخل android.car المتصل فعلياً بشاشة شانجان.",
+    "استعراض جميع خدمات android.car.Car (*_SERVICE) وتجربة hvac و vendor_extension و info و sensor."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "a9e4eff48f6d2bf35179e9f527c6f54ae6d0421d8f3341fd3e4dd7c3a397032a",
+  "zipSha256": "16b30e9cc6541078c201ffe16b901757cd36ec86b414aa7e6884ad3384476ca5",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
