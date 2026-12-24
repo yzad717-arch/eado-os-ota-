@@ -1,13 +1,14 @@
 {
-  "versionCode": 138,
-  "version": "7.5.4",
+  "versionCode": 139,
+  "version": "7.5.5",
   "date": "2026-12-24",
-  "title": "إضافة زر فحص خدمة النوافذ والصوت في صفحة الصيانة مع تقرير تفصيلي لـ android.car وحزم الوكالة",
+  "title": "تفعيل اتصال android.car لأندرويد 9 (API 28) + صلاحية CONTROL_CAR_WINDOWS لفتح وإغلاق الدريشة",
   "changelog": [
-    "إضافة زر «🔍 فحص خدمة النوافذ والصوت» مباشرة داخل صفحة الصيانة مع صندوق تقرير واضح للتصوير.",
-    "فحص مباشر لنتيجة android.car (WINDOW_MOVE) واستخراج حزم الوكالة والخدمات والمستقبلات المصدّرة لربط فتح الدريشة بدقة 100%."
+    "إصلاح استدعاء android.car.Car لأندرويد 9 عبر Car.createCar(Context, ServiceConnection) والاتصال الدائم بـ CarPropertyManager و CarCabinManager.",
+    "إضافة صلاحية android.car.permission.CONTROL_CAR_WINDOWS في Manifest لتمكين التحكم المباشر بالنوافذ بشهادة شانجان.",
+    "تطوير فاحص النوافذ لعرض خصائص WINDOW في السيارة والخدمات المصدّرة داخل platformservice و aiassist."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "38b559af2de5497df24fbcea5403cf3bb2982a1af9b8e1f261d223f090c25d28",
+  "zipSha256": "a9e4eff48f6d2bf35179e9f527c6f54ae6d0421d8f3341fd3e4dd7c3a397032a",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }

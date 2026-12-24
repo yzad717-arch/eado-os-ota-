@@ -2,11 +2,11 @@
   "updated": "2026-12-23",
   "apps": [
     {
-      "id": "eado_plus_os_v754",
+      "id": "eado_plus_os_v755",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.5.4 APK)",
-      "desc": "زر فحص خدمة النوافذ والصوت في صفحة الصيانة + أزرار فتح وإغلاق الدريشة المباشرة + القير الذكي AI",
-      "version": "7.5.4",
+      "name": "تحديث إيدو بلس OS الكامل (v7.5.5 APK)",
+      "desc": "تفعيل android.car لأندرويد 9 + صلاحية CONTROL_CAR_WINDOWS لفتح وإغلاق الدريشة + ربط iFlytek/AiAssist + القير الذكي AI",
+      "version": "7.5.5",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
