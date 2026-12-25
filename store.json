@@ -2,12 +2,12 @@
   "updated": "2026-12-25",
   "apps": [
     {
-      "id": "eado_plus_os_v1102",
+      "id": "eado_plus_os_v1103",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.02 APK)",
-      "desc": "تحسينات عامة + مشغّل الداش كام الاحترافي وتبسيط الواجهة",
-      "version": "1.1.02",
-      "size": "2.5 MB",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.03 APK)",
+      "desc": "فيديو الترحيب اليومي + تطوير شاشة البداية + تحسينات عامة",
+      "version": "1.1.03",
+      "size": "8.2 MB",
       "category": "system",
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -23,6 +23,17 @@
       "defaultNav": true,
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
+    },
+    {
+      "id": "spotify_music",
+      "pkg": "com.spotify.music",
+      "name": "Spotify — سبوتيفاي للموسيقى",
+      "desc": "تطبيق Spotify الرسمي للموسيقى والبودكاست، متوافق مع أندرويد 9 ويعرض صورة واسم الأغنية مباشرة على شاشة إيدو بلس OS (موقّع بشهادة شانجان)",
+      "version": "9.2.12",
+      "size": "150 MB",
+      "category": "media",
+      "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Changan_Signed.apk"
     }
   ]
 }
