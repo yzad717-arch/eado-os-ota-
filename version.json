@@ -1,12 +1,14 @@
 {
-  "versionCode": 142,
-  "version": "1.1.01",
+  "versionCode": 143,
+  "version": "1.1.02",
   "date": "2026-12-25",
-  "title": "تحسينات عامة",
+  "title": "تحسينات عامة + تطوير مشغّل ومعرض الداش كام",
   "changelog": [
-    "تحسينات عامة"
+    "تحسين تجربة القيادة وتكبير أزرار اللمس وتقليل الازدحام في صفحتي سيارتي والإعدادات.",
+    "تطوير مشغّل الداش كام بإضافة شريط التقديم والترجيع باللمس (SeekBar) وعداد الوقت وزر التحميل للجوال.",
+    "تقسيم مقاطع الداش كام تلقائياً حسب التاريخ (اليوم / أمس / أقدم) مع تمييز زاوية الكاميرا."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "ff4f937522c05a7fc93698a2c49b7880001d5394a5a180effbdd7fb3839c097e",
+  "zipSha256": "21e0235f218068f0af05517da05fa0afd72bb4183dc37fbd7c3258badbcdcd61",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
