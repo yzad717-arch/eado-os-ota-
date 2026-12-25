@@ -1,14 +1,12 @@
 {
-  "versionCode": 144,
-  "version": "1.1.03",
+  "versionCode": 145,
+  "version": "1.1.04",
   "date": "2026-12-25",
-  "title": "فيديو الترحيب اليومي + تطوير شاشة البداية + إضافة Spotify للمتجر",
+  "title": "تحديثات عامة",
   "changelog": [
-    "فيديو الترحيب السينمائي الطولي يعمل تلقائياً أول مرة في اليوم فقط مع تخطي فوري باللمس.",
-    "تطوير معالج البداية الأول: إضافة صلاحية التخزين للداش كام، خيار ملء الشاشة، وخانة اسم السائق.",
-    "إضافة تطبيق Spotify الرسمي (موقّع بشهادة شانجان) داخل متجر التطبيقات المدمج."
+    "تحديثات عامة"
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "1fe6a9554854b5e246da3b4b2f237e5b6add4fe8bf51700a5736699e85a71dbb",
+  "zipSha256": "d0ea85b44f4280a1e223eb07f8a9193a94326eae294316eb1083026536b24c2e",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
