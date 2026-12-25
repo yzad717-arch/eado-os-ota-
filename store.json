@@ -25,15 +25,15 @@
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     },
     {
-      "id": "spotify_music",
-      "pkg": "com.spotify.music",
-      "name": "Spotify — سبوتيفاي للموسيقى",
-      "desc": "تطبيق Spotify الرسمي للموسيقى والبودكاست، متوافق مع أندرويد 9 ويعرض صورة واسم الأغنية مباشرة على شاشة إيدو بلس OS (موقّع بشهادة شانجان)",
-      "version": "9.2.12",
-      "size": "150 MB",
+      "id": "spotify_lite",
+      "pkg": "com.spotify.lite",
+      "name": "Spotify Lite — سبوتيفاي الخفيف للسيارة",
+      "desc": "النسخة الرسمية الخفيفة والسريعة من Spotify لشاشات السيارات — حجم 15 MB فقط، تدعم العربية وتعرض اسم وصورة الأغنية على شاشة إيدو بلس OS (موقّعة بشهادة شانجان)",
+      "version": "1.9.0",
+      "size": "15.1 MB",
       "category": "media",
       "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Changan_Signed.apk"
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Lite_Changan_Signed.apk"
     }
   ]
 }
