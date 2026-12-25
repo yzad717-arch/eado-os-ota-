@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "apps": [
     {
-      "id": "eado_plus_os_v757",
+      "id": "eado_plus_os_v1101",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v7.5.7 APK)",
-      "desc": "تسريع التطبيق + واجهة نظيفة + زر «سيارتي» + زر المكيف بتصميم الوكالة الرسمي + القير الذكي AI",
-      "version": "7.5.7",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.01 APK)",
+      "desc": "تحسينات عامة",
+      "version": "1.1.01",
       "size": "2.5 MB",
       "category": "system",
       "icon": "img/app_icon.png",
