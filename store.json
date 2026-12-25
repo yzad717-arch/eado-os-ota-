@@ -2,13 +2,21 @@
   "updated": "2026-12-25",
   "apps": [
     {
-      "id": "eado_plus_os_v1106",
+      "id": "eado_plus_os_v1107",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.06 APK)",
-      "desc": "النسخة المشفّرة والمحمية بالكامل (AES-256 + R8) + داش كام الآيفون MP4 والقص والتعديل",
-      "version": "1.1.06",
-      "size": "8.2 MB",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.07 APK)",
+      "desc": "متجر إيدو بلس v2 المطور (حالة ذكية، شريط تحميل بالسرعة، فحص SHA-256، نافذة تفاصيل) + التشفير الكامل (AES-256 + R8)",
+      "version": "1.1.07",
+      "versionCode": 148,
+      "size": "8.1 MB",
       "category": "system",
+      "featured": true,
+      "sha256": "a3030ec7145050803b8cd9875ef6592392dc1b168277669fd7911cb99f171d02",
+      "changelog": [
+        "متجر إيدو بلس v2 ببطاقة الإصدار المميّز وتصنيفات التحديثات والمثبّتة ونافذة التفاصيل.",
+        "شريط تحميل حي يعرض النسبة والحجم والسرعة مع زر إلغاء فوري وفحص SHA-256.",
+        "تشفير كامل لملفات النظام والواجهات بـ AES-256 + R8."
+      ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
     },
@@ -18,9 +26,14 @@
       "name": "خرائط HERE WeGo (بدون خدمات جوجل)",
       "desc": "خرائط وملاحة احترافية للسيارات تعمل 100% بدون خدمات جوجل — تدعم تحميل خريطة السعودية أوفلاين، الزحمة الحية، والتوجيه الصوتي العربي (موقّعة بشهادة شانجان)",
       "version": "4.19.310",
+      "versionCode": 419310,
       "size": "74.4 MB",
       "category": "nav",
       "defaultNav": true,
+      "changelog": [
+        "ملاحة أوفلاين كاملة لخريطة السعودية والخليج بدون خدمات جوجل.",
+        "توجيه صوتي عربي واضح ومتوافق 100% مع شاشة شانجان Android 9."
+      ],
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     },
@@ -30,8 +43,13 @@
       "name": "Spotify Lite — سبوتيفاي الخفيف للسيارة",
       "desc": "النسخة الرسمية الخفيفة والسريعة من Spotify لشاشات السيارات — حجم 15 MB فقط، تدعم العربية وتعرض اسم وصورة الأغنية على شاشة إيدو بلس OS (موقّعة بشهادة شانجان)",
       "version": "1.9.0",
+      "versionCode": 122274,
       "size": "15.1 MB",
       "category": "media",
+      "changelog": [
+        "نسخة خفيفة جداً (15.1 MB) مدمجة وموقّعة رسمياً بشهادة شانجان.",
+        "تعرض اسم الأغنية وصورة الألبوم الحقيقية على الرئيسية ومركز التحكم."
+      ],
       "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Lite_Changan_Signed.apk"
     }
