@@ -52,6 +52,40 @@
       ],
       "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Lite_Changan_Signed.apk"
+    },
+    {
+      "id": "malus_vpn_cn",
+      "pkg": "com.getmalus.malus.tv",
+      "name": "Malus VPN — VPN صيني خفيف للشاشة",
+      "desc": "تطبيق VPN صيني خفيف جداً (7.5 MB) مصمّم لشاشات التلفاز والسيارات — يمنحك IP صيني لتشغيل خدمات وتطبيقات شانجان الصينية بسلاسة (موقّع بشهادة شانجان)",
+      "version": "5.2.0",
+      "versionCode": 392,
+      "size": "7.5 MB",
+      "category": "system",
+      "sha256": "c0fa70c1ec3774228edaa6bf294f9468b1a26f66f14c4cb5500a19797db4969d",
+      "changelog": [
+        "نسخة خفيفة جداً (7.5 MB) ومتوافقة مع Android 9 وشاشات السيارات.",
+        "موقّع بشهادة شانجان الرسمية ومفحوص ببصمة SHA-256."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Malus_VPN_Changan_Signed.apk"
+    },
+    {
+      "id": "transocks_vpn_cn",
+      "pkg": "com.fobwifi.normal",
+      "name": "Transocks (穿梭) — VPN صيني للعودة للصين",
+      "desc": "أشهر تطبيق VPN صيني لتشغيل التطبيقات والخدمات الصينية من خارج الصين — يدعم الاتصال السريع بخوادم الصين ومتوافق مع Android 9 (موقّع بشهادة شانجان)",
+      "version": "4.1.0",
+      "versionCode": 1023,
+      "size": "28.9 MB",
+      "category": "system",
+      "sha256": "0b092f8a430c15e982829e7df9426e34837468e742868865510e09d2963e9462",
+      "changelog": [
+        "اتصال سريع بسيرفرات الصين لتشغيل التطبيقات الصينية على شاشة السيارة.",
+        "موقّع بشهادة شانجان الرسمية ومفحوص ببصمة SHA-256."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Transocks_Changan_Signed.apk"
     }
   ]
 }
