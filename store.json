@@ -2,20 +2,20 @@
   "updated": "2026-12-27",
   "apps": [
     {
-      "id": "eado_plus_os_v1120",
+      "id": "eado_plus_os_v1121",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.20 APK)",
-      "desc": "إصلاح جذري وشامل لجميع الأزرار والنوافذ على Android 9 + حماية ضد إغلاق النوافذ بالخطأ + تثبيت جسر النظام PlusBridge + خريطة الشوارع الحقيقية في سجل الرحلات",
-      "version": "1.1.20",
-      "versionCode": 161,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.21 APK)",
+      "desc": "تطوير التحكم المباشر بـ Spotify الأصلي + ضبط شامل للوضع النهاري وبطاقة المساحة + إصلاح جذري لجميع الأزرار والنوافذ على Android 9",
+      "version": "1.1.21",
+      "versionCode": 162,
       "size": "8.1 MB",
       "category": "system",
       "featured": true,
-      "sha256": "a18ff19f9b4c9cb6a07adfedd844af26410649655412b90ddb5f3d876fc1e400",
+      "sha256": "f1d27db4cb93b4bc7685b93d3e25ef2d7df5c323c0ae9820a7558491673f1ca5",
       "changelog": [
-        "إصلاح جذري لجميع الأزرار والنوافذ المنبثقة (الواي فاي، البلوتوث، ربط الجوال، مركز التحكم، الداش كام، راديو مكة، أوقات الصلاة، فحص 4G وغيرها).",
-        "إزالة معترض FastTap المسبب للنقر الوهمي + حماية 450ms ضد الإغلاق التلقائي + منع Toast من حجب الأزرار + تثبيت PlusBridge في R8.",
-        "خريطة OpenStreetMap الليلية المجانية في سجل الرحلات + توفير البيانات 100% + التشفير الكامل."
+        "استبدال Spotify Lite بتطبيق Spotify الأصلي الكامل في المتجر وحذف جميع تطبيقات الـ VPN.",
+        "تحكم مباشر بمشغّل الموسيقى عبر MediaController + فتح Spotify الأصلي تلقائياً.",
+        "إصلاح كامل لألوان وتباين الوضع النهاري (الساعة، الطقس، راديو مكة، المساحة) وترتيب أزرار النسخ الاحتياطي."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -38,54 +38,21 @@
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     },
     {
-      "id": "spotify_lite",
-      "pkg": "com.spotify.lite",
-      "name": "Spotify Lite — سبوتيفاي الخفيف للسيارة",
-      "desc": "النسخة الرسمية الخفيفة والسريعة من Spotify لشاشات السيارات — حجم 15 MB فقط، تدعم العربية وتعرض اسم وصورة الأغنية على شاشة إيدو بلس OS (موقّعة بشهادة شانجان)",
-      "version": "1.9.0",
-      "versionCode": 122274,
-      "size": "15.1 MB",
+      "id": "spotify_official",
+      "pkg": "com.spotify.music",
+      "name": "Spotify — سبوتيفاي الأصلي الكامل",
+      "desc": "النسخة الرسمية الأصلية الكاملة من Spotify للسيارة — تعمل بثبات كامل مع تسجيل الدخول والبحث وقوائم التشغيل وتعرض اسم وصورة الأغنية على شاشة إيدو بلس OS (موقّعة بشهادة شانجان)",
+      "version": "9.2.12.3767",
+      "versionCode": 149972737,
+      "size": "150.4 MB",
       "category": "media",
+      "sha256": "4090643c2dbe20fd9c09e19e45ad6793d57b21a6e49da566303912064034ea6f",
       "changelog": [
-        "نسخة خفيفة جداً (15.1 MB) مدمجة وموقّعة رسمياً بشهادة شانجان.",
-        "تعرض اسم الأغنية وصورة الألبوم الحقيقية على الرئيسية ومركز التحكم."
+        "النسخة الرسمية الأصلية الكاملة (v9.2.12) بديلة عن Spotify Lite المتوقفة — مجرّبة ومضمونة على أندرويد.",
+        "متوافقة مع Android 7+ / Android 9 وموقّعة بشهادة شانجان الرسمية ومفحوصة بـ SHA-256."
       ],
       "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Lite_Changan_Signed.apk"
-    },
-    {
-      "id": "malus_vpn_cn",
-      "pkg": "com.getmalus.malus.tv",
-      "name": "Malus VPN — VPN صيني خفيف للشاشة",
-      "desc": "تطبيق VPN صيني خفيف جداً (7.5 MB) مصمّم لشاشات التلفاز والسيارات — يمنحك IP صيني لتشغيل خدمات وتطبيقات شانجان الصينية بسلاسة (موقّع بشهادة شانجان)",
-      "version": "5.2.0",
-      "versionCode": 392,
-      "size": "7.5 MB",
-      "category": "system",
-      "sha256": "c0fa70c1ec3774228edaa6bf294f9468b1a26f66f14c4cb5500a19797db4969d",
-      "changelog": [
-        "نسخة خفيفة جداً (7.5 MB) ومتوافقة مع Android 9 وشاشات السيارات.",
-        "موقّع بشهادة شانجان الرسمية ومفحوص ببصمة SHA-256."
-      ],
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Malus_VPN_Changan_Signed.apk"
-    },
-    {
-      "id": "transocks_vpn_cn",
-      "pkg": "com.fobwifi.normal",
-      "name": "Transocks (穿梭) — VPN صيني للعودة للصين",
-      "desc": "أشهر تطبيق VPN صيني لتشغيل التطبيقات والخدمات الصينية من خارج الصين — يدعم الاتصال السريع بخوادم الصين ومتوافق مع Android 9 (موقّع بشهادة شانجان)",
-      "version": "4.1.0",
-      "versionCode": 1023,
-      "size": "28.9 MB",
-      "category": "system",
-      "sha256": "0b092f8a430c15e982829e7df9426e34837468e742868865510e09d2963e9462",
-      "changelog": [
-        "اتصال سريع بسيرفرات الصين لتشغيل التطبيقات الصينية على شاشة السيارة.",
-        "موقّع بشهادة شانجان الرسمية ومفحوص ببصمة SHA-256."
-      ],
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Transocks_Changan_Signed.apk"
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Changan_Signed.apk"
     }
   ]
 }
