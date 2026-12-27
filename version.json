@@ -1,14 +1,14 @@
 {
-  "versionCode": 156,
-  "version": "1.1.15",
+  "versionCode": 157,
+  "version": "1.1.16",
   "date": "2026-12-27",
-  "title": "إضافة زر فحص 4G / T-Box الأصلي + حزمة الأداء الفائق Turbo Mode",
+  "title": "أداة فحص الشبكة والـ 4G / T-Box المدمجة (من برمجتنا) + Turbo Mode",
   "changelog": [
-    "إضافة زر «📶 فحص 4G / T-Box» في صفحة «سيارتي» وتبويب «الوكالة» لفتح أداة تشخيص الشبكة الأصلية (com.incall.apps.diagnose4G).",
+    "بناء أداة فحص شاملة للشبكة والـ 4G / T-Box والـ GPS (إشارة الواي فاي، حالة شريحة 4G والتجوال، واجهات الشبكة، خدمات T-Box، وفحص Ping لحظي).",
     "حزمة الأداء الفائق Turbo Mode (لمس فوري 0ms، تخفيف GPU، رفع أولوية WebView).",
     "توفير البيانات 100% + زر ربط الجوال + أيقونة المكيف الجديدة + التشفير الكامل."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "61e3974536952b89ce15cfd04df3954bbfbe08cf8e9d88e08352da54c232c44f",
+  "zipSha256": "442a5e1bf272847475f21210f701e5b3e009c201f6cf32c84d93679ac7a3dd6c",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
