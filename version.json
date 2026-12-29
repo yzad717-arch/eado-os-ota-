@@ -1,14 +1,14 @@
 {
-  "versionCode": 184,
-  "version": "1.1.43",
+  "versionCode": 185,
+  "version": "1.1.44",
   "date": "2026-12-29",
-  "title": "استبدال Spotify بتطبيق SimpMusic FOSS (بدون خدمات جوجل) في المتجر ومشغّل الموسيقى الافتراضي",
+  "title": "ترقية المتصفح الداخلي لأقصى قوة (Chrome 131 UA + DRM + نوافذ الدخول + Polyfills) + اختصار Spotify Web",
   "changelog": [
-    "حذف Spotify من المتجر واستبداله بتطبيق SimpMusic FOSS v2.9.0 الموقّع بشهادة شانجان — يعمل بثبات 100% على Android 9 بدون خدمات جوجل ولا إغلاق تلقائي.",
-    "تحديث زر تشغيل الموسيقى السريع ليفتح SimpMusic تلقائياً مع دعم عرض اسم وصورة الأغنية وأزرار الدركسون.",
-    "يشمل جميع ميزات v1.1.42 (دعم MediaSession الرسمي لراديو مكة المكرمة وخرائط 3D والإقلاع الفوري)."
+    "ترقية المتصفح الداخلي بالكامل: تعريف Chrome 131 الحديث لتجاوز حظر المواقع، تفعيل DRM/EME للصوت والفيديو المحمي، دعم نوافذ تسجيل الدخول target=_blank، حفظ الكوكيز تلقائياً، وحقن Polyfills لـ ES2020+ لتوافق أعلى على Android 9.",
+    "إضافة اختصار Spotify Web (open.spotify.com) في صفحة التطبيقات وشريط المتصفح مع تفعيل وضع سطح المكتب تلقائياً ومنع التحويل لمتجر التطبيقات.",
+    "يشمل متجر إيدو بلس المحدّث مع SimpMusic FOSS v2.9.0 (28.6 MB) بديلاً عن Spotify APK."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "e7c0504ab009e2f545aa29acdd6fc73987e62b4cb324eea030215c2660aca6a7",
+  "zipSha256": "58b01308c0555726343cdaaba2c3ccf6c4d2671e0bb69912a83dd92c20c4d66d",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
