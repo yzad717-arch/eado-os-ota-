@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1145",
+      "id": "eado_plus_os_v1146",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.45 APK)",
-      "desc": "أداة الفحص الشامل للنظام والشاشة (🩺 Health Check Pro) + المتصفح الداخلي القوي (Chrome 131 + DRM + Polyfills) + Spotify Web + SimpMusic FOSS",
-      "version": "1.1.45",
-      "versionCode": 186,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.46 APK)",
+      "desc": "إصلاح سحب الصوت والسطوع في القائمة العلوية + أداة الفحص الشامل + المتصفح الداخلي القوي + Spotify Web + SimpMusic FOSS",
+      "version": "1.1.46",
+      "versionCode": 187,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "d690fc5c44372d381efb85a8a98b18cedd1e1d5968f516a70a110f2a3f51f243",
+      "sha256": "960b5e1c3e31465cde8197d38fc57dc11569a0dfc641d227ab74fbe6853572e8",
       "changelog": [
-        "أداة الفحص الشامل للنظام والشاشة (الرام، التخزين، WebView، GPS، الشبكة، الصلاحيات مع تفعيل مباشر، التطبيقات المرتبطة، وسيرفرات الخريطة والمتجر).",
-        "ترقية المتصفح الداخلي (Chrome 131 + DRM + نوافذ الدخول + Polyfills) + Spotify Web + SimpMusic FOSS."
+        "إصلاح عمود الصوت والسطوع في القائمة العلوية ليصبح سحباً نسبياً سلساً مثل iOS بدون انخفاض مفاجئ عند اللمس.",
+        "يشمل أداة الفحص الشامل + المتصفح الداخلي القوي (Chrome 131 + DRM + Polyfills) + Spotify Web + SimpMusic FOSS."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
