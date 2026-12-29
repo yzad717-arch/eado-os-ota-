@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1149",
+      "id": "eado_plus_os_v1150",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.49 APK)",
-      "desc": "متصفح EadoBrowser Pro المعاد بناؤه (تبويبات + حجب إعلانات + مقاس شاشة شانجان) + OuterTune v0.10.1 + أداة الفحص الشامل + إصلاح الصوت",
-      "version": "1.1.49",
-      "versionCode": 190,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.50 APK)",
+      "desc": "عرض اسم وصورة الأغنية من المتصفح الداخلي على الشاشة والطبلون + أزرار الدركسون + تشغيل بالخلفية + متصفح EadoBrowser Pro + الفحص الشامل",
+      "version": "1.1.50",
+      "versionCode": 191,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "bfcde3097c4b3c66a44e406e4f1108bfa1d82638effd7bcc75465bb50afd3d2a",
+      "sha256": "2bda88004817d3eec0f29db0732276c65eda9f25bab9005b6df606bc27052840",
       "changelog": [
-        "إعادة بناء المتصفح الداخلي بالكامل (EadoBrowser Pro) بتبويبات متعددة وشريط عنوان واسع لمقاس شاشة شانجان 13.2 بوصة وحجب إعلانات وصفحة بداية سريعة.",
-        "يشمل OuterTune v0.10.1 + أداة الفحص الشامل + إصلاح سحب الصوت والسطوع."
+        "إرسال اسم الأغنية والفنان وصورة الغلاف تلقائياً من المتصفح الداخلي (EadoBrowser Pro) إلى شاشة إيدو بلس OS وإلى الطبلون (MediaSession) مع دعم أزرار الدركسون والتصغير للتشغيل بالخلفية (⌄).",
+        "حذف تطبيق الأغاني من المتجر والاعتماد الكامل على المتصفح الداخلي الاحترافي."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -35,23 +35,6 @@
       ],
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
-    },
-    {
-      "id": "outertune_foss",
-      "pkg": "com.dd3boh.outertune",
-      "name": "OuterTune — موسيقى يوتيوب + فلاش USB (بدون إعلانات)",
-      "desc": "أخف وأثبت تطبيق موسيقى لشاشة شانجان Android 9 (9.6 MB فقط!) — يعمل 100% بدون خدمات جوجل وبدون فحص توقيع، يدعم YouTube Music مجاناً بدون إعلانات + تحميل أوفلاين + تشغيل ملفات MP3 من الفلاش + عرض اسم وصورة الأغنية وأزرار الدركسون (موقّع بشهادة شانجان ومختبر فعلياً)",
-      "version": "0.10.1",
-      "versionCode": 71,
-      "size": "9.6 MB",
-      "category": "media",
-      "sha256": "c24cccdac458060e463f38dfe6fe4f8684e106287f9f9dce175a48898be9afa8",
-      "changelog": [
-        "مفتوح المصدر بالكامل (v0.10.1) ومختبر بصرياً بعد التوقيع بشهادة شانجان — يعمل فوراً بدون أي تحذير توقيع وبدون خدمات جوجل.",
-        "خفيف جداً (9.6 MB)، يدعم YouTube Music بدون إعلانات + التحميل أوفلاين + ملفات MP3/FLAC المحلية + MediaSession."
-      ],
-      "icon": "img/icon_outertune.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/OuterTune_Changan_Signed.apk"
     }
   ]
 }
