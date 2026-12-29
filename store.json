@@ -35,24 +35,6 @@
       ],
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
-    },
-    {
-      "id": "cromite_browser",
-      "pkg": "org.cromite.cromite",
-      "name": "🌐 متصفح Cromite الأقوى (تثبيت اختياري — بدون إعلانات)",
-      "desc": "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 المستقل + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي ويب — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
-      "version": "138.0.7204.184",
-      "versionCode": 720418404,
-      "size": "137.0 MB",
-      "category": "media",
-      "featured": true,
-      "sha256": "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
-      "changelog": [
-        "محرك Chromium 138 حقيقي مستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
-        "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + تشغيل الصوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
-      ],
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
     }
   ]
 }
