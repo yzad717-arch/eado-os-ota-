@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1147",
+      "id": "eado_plus_os_v1148",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.47 APK)",
-      "desc": "إصلاح جذري لتفعيل التحديث فور تثبيت الـ APK + المتصفح الداخلي القوي + Spotify Web + أداة الفحص الشامل + إصلاح الصوت + SimpMusic FOSS",
-      "version": "1.1.47",
-      "versionCode": 188,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.48 APK)",
+      "desc": "تطبيق الموسيقى OuterTune v0.10.1 (9.6 MB بدون فحص توقيع) + أداة الفحص الشامل + إصلاح الصوت + المتصفح المطوّر + Spotify Web",
+      "version": "1.1.48",
+      "versionCode": 189,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "fd992b37ca60dbba09e0c20f03d62dd53aa17becd1861d75af0f7cc60f268b33",
+      "sha256": "ce1a4dfd89b552da5da0ab03ebf7b9b718330488a732427a571eb0cc1f5b244e",
       "changelog": [
-        "إصلاح جذري لمشكلة بقاء الإصدار القديم بعد تثبيت الـ APK (مسح كاش OTA القديم تلقائياً وتحديث رقم الإصدار المدمج).",
-        "يشمل المتصفح الداخلي القوي + Spotify Web + أداة الفحص الشامل + إصلاح سحب الصوت والسطوع + SimpMusic FOSS."
+        "تحديث مشغل الموسيقى الافتراضي والمتجر إلى OuterTune v0.10.1 (9.6 MB — مختبر بصرياً ويعمل فوراً بتوقيع شانجان).",
+        "يشمل إصلاح رقم الإصدار + أداة الفحص الشامل + إصلاح سحب الصوت والسطوع + المتصفح الداخلي المطوّر."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -37,21 +37,21 @@
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     },
     {
-      "id": "simpmusic_foss",
-      "pkg": "com.maxrave.simpmusic",
-      "name": "SimpMusic — مشغل موسيقى شبيه Spotify (بدون خدمات جوجل)",
-      "desc": "أفضل بديل لـ Spotify على شاشة شانجان Android 9 — يعمل 100% بدون خدمات جوجل ولا إعلانات، يعتمد على مكتبة YouTube Music مع تشغيل بالخلفية وتحميل أوفلاين وعرض اسم وصورة الأغنية على الشاشة والطبلون (موقّع بشهادة شانجان)",
-      "version": "2.9.0",
-      "versionCode": 66,
-      "size": "28.6 MB",
+      "id": "outertune_foss",
+      "pkg": "com.dd3boh.outertune",
+      "name": "OuterTune — موسيقى يوتيوب + فلاش USB (بدون إعلانات)",
+      "desc": "أخف وأثبت تطبيق موسيقى لشاشة شانجان Android 9 (9.6 MB فقط!) — يعمل 100% بدون خدمات جوجل وبدون فحص توقيع، يدعم YouTube Music مجاناً بدون إعلانات + تحميل أوفلاين + تشغيل ملفات MP3 من الفلاش + عرض اسم وصورة الأغنية وأزرار الدركسون (موقّع بشهادة شانجان ومختبر فعلياً)",
+      "version": "0.10.1",
+      "versionCode": 71,
+      "size": "9.6 MB",
       "category": "media",
-      "sha256": "9df97673a11de7997fd287db78c6c22c46b74f82883da572aa8f50eb849c83e6",
+      "sha256": "c24cccdac458060e463f38dfe6fe4f8684e106287f9f9dce175a48898be9afa8",
       "changelog": [
-        "نسخة FOSS مفتوحة المصدر (v2.9.0) خالية تماماً من خدمات جوجل وفحص التوقيع — تعمل بثبات كامل على Android 9.",
-        "تدعم البحث وقوائم التشغيل والتحميل أوفلاين و MediaSession لعرض اسم وصورة الأغنية وأزرار الدركسون."
+        "مفتوح المصدر بالكامل (v0.10.1) ومختبر بصرياً بعد التوقيع بشهادة شانجان — يعمل فوراً بدون أي تحذير توقيع وبدون خدمات جوجل.",
+        "خفيف جداً (9.6 MB)، يدعم YouTube Music بدون إعلانات + التحميل أوفلاين + ملفات MP3/FLAC المحلية + MediaSession."
       ],
-      "icon": "img/icon_simpmusic.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/SimpMusic_Changan_Signed.apk"
+      "icon": "img/icon_outertune.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/OuterTune_Changan_Signed.apk"
     }
   ]
 }

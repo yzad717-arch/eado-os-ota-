@@ -1,13 +1,13 @@
 {
-  "versionCode": 188,
-  "version": "1.1.47",
+  "versionCode": 189,
+  "version": "1.1.48",
   "date": "2026-12-29",
-  "title": "إصلاح جذري لتحديث الإصدار بعد تثبيت الـ APK + جميع ميزات المتصفح والفحص الشامل وإصلاح الصوت و SimpMusic",
+  "title": "استبدال SimpMusic بتطبيق OuterTune v0.10.1 (9.6 MB — مختبر بصرياً بدون أي تحذير توقيع)",
   "changelog": [
-    "إصلاح جذري لمشكلة بقاء رقم الإصدار القديم (v1.1.42) بعد تثبيت الـ APK: تحديث BUILTIN_VER_CODE داخل MainActivity.java وحذف كاش web_ota القديم تلقائياً فور تثبيت أي نسخة APK أحدث.",
-    "تشمل جميع الميزات الجديدة: المتصفح الداخلي المطوّر (Chrome 131 + DRM + Polyfills) + اختصار Spotify Web + أداة الفحص الشامل (🩺 فحص شامل) + إصلاح سحب عمود الصوت والسطوع + SimpMusic FOSS في المتجر."
+    "استبدال SimpMusic بتطبيق OuterTune v0.10.1 الموقّع بشهادة شانجان (9.6 MB فقط، مجاني بدون إعلانات، يوتيوب ميوزك + ملفات MP3 من الفلاش، ومختبر بصرياً بدون أي تحذير Unofficial app).",
+    "تشمل جميع ترقيات v1.1.47: إصلاح تحديث الإصدار تلقائياً + أداة الفحص الشامل (🩺) + إصلاح سحب الصوت والسطوع + المتصفح الداخلي المطوّر + Spotify Web."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "a358828185b61754da79cea51cdde60ecf8061d5b6973059e12ba75804cb3173",
+  "zipSha256": "4717746732d7ad97d0f942a9373a67acb714c668cd0669c3602bb7e97933dcd1",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
