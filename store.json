@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1144",
+      "id": "eado_plus_os_v1145",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.44 APK)",
-      "desc": "ترقية المتصفح الداخلي لأقصى قوة (Chrome 131 + DRM + Polyfills + نوافذ الدخول) + اختصار Spotify Web + دعم SimpMusic FOSS و MediaSession لراديو مكة",
-      "version": "1.1.44",
-      "versionCode": 185,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.45 APK)",
+      "desc": "أداة الفحص الشامل للنظام والشاشة (🩺 Health Check Pro) + المتصفح الداخلي القوي (Chrome 131 + DRM + Polyfills) + Spotify Web + SimpMusic FOSS",
+      "version": "1.1.45",
+      "versionCode": 186,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "538632cbcaca67380c61366f3d966dae0e68fadfe2ba75488553967aceb65e95",
+      "sha256": "d690fc5c44372d381efb85a8a98b18cedd1e1d5968f516a70a110f2a3f51f243",
       "changelog": [
-        "ترقية المتصفح الداخلي لأقصى قوة على Android 9 (Chrome 131 UA + DRM + نوافذ تسجيل الدخول + حفظ الكوكيز + Polyfills).",
-        "إضافة اختصار Spotify Web في التطبيقات وشريط المتصفح مع وضع سطح المكتب التلقائي + SimpMusic FOSS في المتجر."
+        "أداة الفحص الشامل للنظام والشاشة (الرام، التخزين، WebView، GPS، الشبكة، الصلاحيات مع تفعيل مباشر، التطبيقات المرتبطة، وسيرفرات الخريطة والمتجر).",
+        "ترقية المتصفح الداخلي (Chrome 131 + DRM + نوافذ الدخول + Polyfills) + Spotify Web + SimpMusic FOSS."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"

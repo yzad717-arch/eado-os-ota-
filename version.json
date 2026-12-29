@@ -1,14 +1,13 @@
 {
-  "versionCode": 185,
-  "version": "1.1.44",
+  "versionCode": 186,
+  "version": "1.1.45",
   "date": "2026-12-29",
-  "title": "ترقية المتصفح الداخلي لأقصى قوة (Chrome 131 UA + DRM + نوافذ الدخول + Polyfills) + اختصار Spotify Web",
+  "title": "أداة الفحص الشامل للنظام والشاشة (EadoPlus Health Check Pro) + ترقية المتصفح الداخلي و Spotify Web",
   "changelog": [
-    "ترقية المتصفح الداخلي بالكامل: تعريف Chrome 131 الحديث لتجاوز حظر المواقع، تفعيل DRM/EME للصوت والفيديو المحمي، دعم نوافذ تسجيل الدخول target=_blank، حفظ الكوكيز تلقائياً، وحقن Polyfills لـ ES2020+ لتوافق أعلى على Android 9.",
-    "إضافة اختصار Spotify Web (open.spotify.com) في صفحة التطبيقات وشريط المتصفح مع تفعيل وضع سطح المكتب تلقائياً ومنع التحويل لمتجر التطبيقات.",
-    "يشمل متجر إيدو بلس المحدّث مع SimpMusic FOSS v2.9.0 (28.6 MB) بديلاً عن Spotify APK."
+    "إضافة أداة الفحص الشامل للنظام والشاشة (🩺 فحص شامل) في التطبيقات والصيانة والإعدادات: فحص الرام والتخزين و WebView والأقمار والشبكة والصلاحيات الحيوية مع زر تفعيل مباشر + فحص استجابة سيرفر الخريطة والمتجر + نسخ التقرير.",
+    "تشمل جميع ترقيات v1.1.44 (المتصفح الداخلي القوي Chrome 131 + DRM + نوافذ الدخول + Polyfills + اختصار Spotify Web) و SimpMusic FOSS في المتجر."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "58b01308c0555726343cdaaba2c3ccf6c4d2671e0bb69912a83dd92c20c4d66d",
+  "zipSha256": "2c1963c64b56c4389c915a3fa6bd665c97b6025d80d58b529c68cb0c72db60d9",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
