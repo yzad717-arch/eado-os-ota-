@@ -1,14 +1,13 @@
 {
-  "versionCode": 202,
-  "version": "1.1.61",
+  "versionCode": 203,
+  "version": "1.1.62",
   "date": "2026-12-29",
-  "title": "اختبار قراءة android.car (المكيف والأبواب والخصائص) + صلاحيات Android Automotive 🚗",
+  "title": "النسخة المستقرة النظيفة (9.6 MB): إزالة أدوات الفحص التجريبية وتخفيف الصلاحيات ✨",
   "changelog": [
-    "إضافة صلاحيات android.car.permission القياسية في AndroidManifest لاختبار الاتصال المباشر بـ CarService.",
-    "إضافة زر (اختبار قراءة android.car) داخل نافذة فاحص واجهة السيارة للتحقق من CarHvac وCarCabin وCarPropertyManager.",
-    "يشمل جميع مزايا v1.1.60 الخفيفة (9.6 MB) + متصفح Cromite 138 في المتجر."
+    "إزالة صلاحيات وأدوات فحص android.car التجريبية بعد اكتمال الاختبار لإبقاء النظام نظيفاً وخفيفاً.",
+    "يشمل جميع المزايا المستقرة: متصفح Cromite 138 في المتجر + خرائط HERE WeGo + EadoDrop + محرك تخفيف المعالج الذكي."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "84e558d4344187e0b5bf4158d0ae50ecb27ee8076211a7b4a896de3355727fe1",
+  "zipSha256": "80f06e7f206ccadee92868955351a6ed85f028d0ef9e214053cd09340f4e14d4",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
