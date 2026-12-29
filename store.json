@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1142",
+      "id": "eado_plus_os_v1143",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.42 APK)",
-      "desc": "دعم MediaSession الرسمي لراديو مكة المكرمة (غلاف 512px + اسم المحطة للطبلون + أزرار الدركسون) + إقلاع فوري بدون ANR + خرائط مباني 3D في كل الواجهات",
-      "version": "1.1.42",
-      "versionCode": 183,
-      "size": "9.5 MB",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.43 APK)",
+      "desc": "استبدال Spotify بتطبيق SimpMusic FOSS (بدون خدمات جوجل) + دعم MediaSession الرسمي لراديو مكة المكرمة + إقلاع فوري بدون ANR + خرائط مباني 3D",
+      "version": "1.1.43",
+      "versionCode": 184,
+      "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "9a52b0a4d63ffb558dbdf3752226659a93463d15914ff589991bfbe1b2ad90e5",
+      "sha256": "677f8032ecee9d9066db60f7544361be07d412734d5a6c2571b5965cc351d300",
       "changelog": [
-        "دعم MediaSession الرسمي لراديو مكة مع صورة غلاف 512px وأزرار الدركسون (التالي/السابق/إيقاف).",
-        "إقلاع فوري Zero-ANR + خرائط مباني 3D + دعم زر الرجوع + بحث قريب فائق الدقة + شريط تأكيد ساهر."
+        "استبدال Spotify في المتجر ومشغّل الموسيقى الافتراضي بتطبيق SimpMusic FOSS v2.9.0 الموقّع بشهادة شانجان.",
+        "دعم MediaSession الرسمي لراديو مكة مع صورة غلاف 512px وأزرار الدركسون + خرائط 3D."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -37,21 +37,21 @@
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
     },
     {
-      "id": "spotify_official",
-      "pkg": "com.spotify.music",
-      "name": "Spotify — سبوتيفاي الأصلي الكامل",
-      "desc": "النسخة الرسمية الأصلية الكاملة من Spotify للسيارة — تعمل بثبات كامل مع تسجيل الدخول والبحث وقوائم التشغيل وتعرض اسم وصورة الأغنية على شاشة إيدو بلس OS (موقّعة بشهادة شانجان)",
-      "version": "9.2.12.3767",
-      "versionCode": 149972737,
-      "size": "150.4 MB",
+      "id": "simpmusic_foss",
+      "pkg": "com.maxrave.simpmusic",
+      "name": "SimpMusic — مشغل موسيقى شبيه Spotify (بدون خدمات جوجل)",
+      "desc": "أفضل بديل لـ Spotify على شاشة شانجان Android 9 — يعمل 100% بدون خدمات جوجل ولا إعلانات، يعتمد على مكتبة YouTube Music مع تشغيل بالخلفية وتحميل أوفلاين وعرض اسم وصورة الأغنية على الشاشة والطبلون (موقّع بشهادة شانجان)",
+      "version": "2.9.0",
+      "versionCode": 66,
+      "size": "28.6 MB",
       "category": "media",
-      "sha256": "4090643c2dbe20fd9c09e19e45ad6793d57b21a6e49da566303912064034ea6f",
+      "sha256": "9df97673a11de7997fd287db78c6c22c46b74f82883da572aa8f50eb849c83e6",
       "changelog": [
-        "النسخة الرسمية الأصلية الكاملة (v9.2.12) بديلة عن Spotify Lite المتوقفة — مجرّبة ومضمونة على أندرويد.",
-        "متوافقة مع Android 7+ / Android 9 وموقّعة بشهادة شانجان الرسمية ومفحوصة بـ SHA-256."
+        "نسخة FOSS مفتوحة المصدر (v2.9.0) خالية تماماً من خدمات جوجل وفحص التوقيع — تعمل بثبات كامل على Android 9.",
+        "تدعم البحث وقوائم التشغيل والتحميل أوفلاين و MediaSession لعرض اسم وصورة الأغنية وأزرار الدركسون."
       ],
-      "icon": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Spotify_Changan_Signed.apk"
+      "icon": "img/icon_simpmusic.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/SimpMusic_Changan_Signed.apk"
     }
   ]
 }
