@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1153",
+      "id": "eado_plus_os_v1154",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.53 APK)",
-      "desc": "إرسال الأغاني والفيديو من الجوال لملفات الوكالة (EadoDrop) + وضع الاستراحة والتخييم الليلي (🏕️ Tesla Camp Mode) + تسريع المتصفح 4x + واجهة الخريطة الكاملة",
-      "version": "1.1.53",
-      "versionCode": 194,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.54 APK)",
+      "desc": "محرك تخفيف المعالج الذكي (⚡ Smart CPU Governor + وضع الأداء الفائق + حماية الرام + تجميد الوقوف) + EadoDrop لملفات الوكالة + وضع الاستراحة الليلي",
+      "version": "1.1.54",
+      "versionCode": 195,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "6ac69355be7a5769755aafccd466a4cf5916e086dbbca70e4e6aff83d92ff96e",
+      "sha256": "9b3183dc5b0da33907c00113827b54e9b0b4e34cf205f943e3df0ae90dc87e7b",
       "changelog": [
-        "ميزة EadoDrop لإرسال الأغاني والفيديو والصور من الجوال بالواي فاي مباشرة إلى ملفات وأغاني الوكالة (Music/Movies/Pictures/EadoPlus) مع MediaScanner فوري.",
-        "وضع الاستراحة والتخييم الليلي (🏕️ Tesla Camp Mode) من القائمة العلوية مع ساعة عملاقة وتحكم بالموسيقى والراديو والسطوع."
+        "محرك تخفيف المعالج الذكي (Smart CPU Governor): تجميد الوقوف + حماية الرام التلقائية + زر «⚡ خفيف» (Ultra-Light) + محلّل المعالج في الفحص الشامل.",
+        "يشمل EadoDrop لإرسال الأغاني والفيديو من الجوال لملفات الوكالة + وضع الاستراحة الليلي + تسريع المتصفح 4x."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
