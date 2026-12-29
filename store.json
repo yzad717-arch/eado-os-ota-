@@ -20,22 +20,22 @@
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
     },
     {
-      "id": "cromite_browser",
-      "pkg": "org.cromite.cromite",
-      "name": "🌐 متصفح Cromite الأقوى (يُثبّت مرة واحدة — بدون إعلانات)",
-      "desc": "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
-      "version": "138.0.7204.184",
-      "versionCode": 720418404,
-      "size": "137.0 MB",
+      "id": "newpipe_media",
+      "pkg": "org.schabi.newpipe",
+      "name": "🎵 NewPipe (يوتيوب ويوتيوب ميوزك بدون إعلانات — خفيف جداً)",
+      "desc": "أسرع وأخف مشغّل يوتيوب ويوتيوب ميوزك لشاشة شانجان (16.2 MB فقط، بدون إعلانات، تشغيل الصوت بالخلفية مع واجهة تسلا FSD والخريطة، بدون خدمات جوجل — موقّع بشهادة شانجان)",
+      "version": "0.29.3",
+      "versionCode": 1017,
+      "size": "16.2 MB",
       "category": "media",
       "featured": true,
-      "sha256": "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
+      "sha256": "851838a794b7cee1bdd56866597fe142b1b1414530cf1e1891f76399e07f326f",
       "changelog": [
-        "محرك Chromium 138 حديث ومستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
-        "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + صوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
+        "تشغيل يوتيوب ويوتيوب ميوزك بدون إعلانات وبصوت فوري بالخلفية على رام 2 جيجا بدون أي تعليق.",
+        "حجم خفيف جداً (16.2 MB) ويعمل 100% بدون خدمات جوجل — موقّع بشهادة شانجان."
       ],
-      "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
+      "icon": "img/icon_youtube.png",
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/NewPipe_Changan_Signed.apk"
     },
     {
       "id": "here_wego",
