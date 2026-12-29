@@ -1,13 +1,13 @@
 {
-  "versionCode": 187,
-  "version": "1.1.46",
+  "versionCode": 188,
+  "version": "1.1.47",
   "date": "2026-12-29",
-  "title": "إصلاح سحب عمود الصوت والسطوع في القائمة العلوية (سحب نسبي سلس مثل iOS بدون انخفاض مفاجئ)",
+  "title": "إصلاح جذري لتحديث الإصدار بعد تثبيت الـ APK + جميع ميزات المتصفح والفحص الشامل وإصلاح الصوت و SimpMusic",
   "changelog": [
-    "إصلاح مشكلة انخفاض الصوت عند محاولة رفعه من القائمة العلوية (مركز التحكم): تحويل عمود الصوت والسطوع إلى سحب نسبي سلس (السحب للأعلى يرفع مباشرة من المستوى الحالي بدون هبوط عند اللمس) مع منع تداخل تمرير الصفحة.",
-    "تشمل أداة الفحص الشامل (🩺 Health Check Pro) والمتصفح الداخلي القوي (Chrome 131 + DRM + Polyfills) واختصار Spotify Web و SimpMusic FOSS."
+    "إصلاح جذري لمشكلة بقاء رقم الإصدار القديم (v1.1.42) بعد تثبيت الـ APK: تحديث BUILTIN_VER_CODE داخل MainActivity.java وحذف كاش web_ota القديم تلقائياً فور تثبيت أي نسخة APK أحدث.",
+    "تشمل جميع الميزات الجديدة: المتصفح الداخلي المطوّر (Chrome 131 + DRM + Polyfills) + اختصار Spotify Web + أداة الفحص الشامل (🩺 فحص شامل) + إصلاح سحب عمود الصوت والسطوع + SimpMusic FOSS في المتجر."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "4d9afc3f5f4b7359c5e663e112eada407f17525c09ee66507a361529bc584fb3",
+  "zipSha256": "a358828185b61754da79cea51cdde60ecf8061d5b6973059e12ba75804cb3173",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }

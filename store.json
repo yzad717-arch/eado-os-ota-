@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1146",
+      "id": "eado_plus_os_v1147",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.46 APK)",
-      "desc": "إصلاح سحب الصوت والسطوع في القائمة العلوية + أداة الفحص الشامل + المتصفح الداخلي القوي + Spotify Web + SimpMusic FOSS",
-      "version": "1.1.46",
-      "versionCode": 187,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.47 APK)",
+      "desc": "إصلاح جذري لتفعيل التحديث فور تثبيت الـ APK + المتصفح الداخلي القوي + Spotify Web + أداة الفحص الشامل + إصلاح الصوت + SimpMusic FOSS",
+      "version": "1.1.47",
+      "versionCode": 188,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "960b5e1c3e31465cde8197d38fc57dc11569a0dfc641d227ab74fbe6853572e8",
+      "sha256": "fd992b37ca60dbba09e0c20f03d62dd53aa17becd1861d75af0f7cc60f268b33",
       "changelog": [
-        "إصلاح عمود الصوت والسطوع في القائمة العلوية ليصبح سحباً نسبياً سلساً مثل iOS بدون انخفاض مفاجئ عند اللمس.",
-        "يشمل أداة الفحص الشامل + المتصفح الداخلي القوي (Chrome 131 + DRM + Polyfills) + Spotify Web + SimpMusic FOSS."
+        "إصلاح جذري لمشكلة بقاء الإصدار القديم بعد تثبيت الـ APK (مسح كاش OTA القديم تلقائياً وتحديث رقم الإصدار المدمج).",
+        "يشمل المتصفح الداخلي القوي + Spotify Web + أداة الفحص الشامل + إصلاح سحب الصوت والسطوع + SimpMusic FOSS."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
