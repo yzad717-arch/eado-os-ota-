@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1160",
+      "id": "eado_plus_os_v1161",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.60 APK — 9.6 MB)",
-      "desc": "النسخة الخفيفة (9.6 MB): إضافة فاحص واجهة السيارة الرسمي (Vehicle API) لقراءة android.car وخدمات شانجان المصدّرة تمهيداً للتحكم بالمكيف وأوضاع القيادة وFCW/AEB 🔍",
-      "version": "1.1.60",
-      "versionCode": 201,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.61 APK — 9.6 MB)",
+      "desc": "النسخة الخفيفة (9.6 MB): إضافة صلاحيات android.car القياسية وزر اختبار قراءة CarHvac / CarCabin / CarPropertyManager تمهيداً للتحكم الكامل بالسيارة 🚗",
+      "version": "1.1.61",
+      "versionCode": 202,
       "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "7b3ed71bc89961230e86ecc577f7de7832c2399d8b4b52eef12255be1589e851",
+      "sha256": "c5983a077368edba9dfc16a811df5bd533dd83fbf50d89be6baaeba1192aacd6",
       "changelog": [
-        "إضافة فاحص واجهة السيارة الرسمي (Vehicle API) في صفحة سيارتي والإعدادات.",
-        "يشمل جميع مزايا v1.1.59 الخفيفة (9.6 MB) + متصفح Cromite 138 في المتجر."
+        "إضافة صلاحيات android.car.permission وزر اختبار قراءة CarService داخل فاحص واجهة السيارة.",
+        "يشمل جميع مزايا v1.1.60 الخفيفة (9.6 MB) + متصفح Cromite 138 في المتجر."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"

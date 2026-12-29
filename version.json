@@ -1,14 +1,14 @@
 {
-  "versionCode": 201,
-  "version": "1.1.60",
+  "versionCode": 202,
+  "version": "1.1.61",
   "date": "2026-12-29",
-  "title": "فاحص واجهة السيارة الرسمي (Vehicle API) للتحضير للتحكم بالمكيف وأوضاع القيادة 🔍",
+  "title": "اختبار قراءة android.car (المكيف والأبواب والخصائص) + صلاحيات Android Automotive 🚗",
   "changelog": [
-    "إضافة أداة فحص واجهة السيارة الرسمية (Vehicle API) لقراءة تطابق توقيع شانجان ومكتبات android.car وحزم الوكالة المصدّرة على شاشة SWC.7013.",
-    "متوفرة بزر مباشر في صفحة سيارتي وفي الإعدادات (تتطلب تثبيت تحديث v1.1.60 APK من المتجر).",
-    "يشمل جميع مزايا v1.1.59 (الحجم الخفيف 9.6 MB + متصفح Cromite 138 في المتجر + HERE WeGo)."
+    "إضافة صلاحيات android.car.permission القياسية في AndroidManifest لاختبار الاتصال المباشر بـ CarService.",
+    "إضافة زر (اختبار قراءة android.car) داخل نافذة فاحص واجهة السيارة للتحقق من CarHvac وCarCabin وCarPropertyManager.",
+    "يشمل جميع مزايا v1.1.60 الخفيفة (9.6 MB) + متصفح Cromite 138 في المتجر."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "7affb532c5636959ad356ae98ebd2a606e3dcfdc0cf8ffd3ec93df29fd0ae7cc",
+  "zipSha256": "84e558d4344187e0b5bf4158d0ae50ecb27ee8076211a7b4a896de3355727fe1",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
