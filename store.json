@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1156",
+      "id": "eado_plus_os_v1157",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.56 APK)",
-      "desc": "سيارة شانجان إيدو بلس المفرّغة الحقيقية داخل واجهة تسلا FSD + طريق واقعي نظيف بدون أنوار وهمية + كشف نوع الطريق (حارة/رئيسي/سريع) + OBD2 حي ⚡",
-      "version": "1.1.56",
-      "versionCode": 197,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.57 APK)",
+      "desc": "إصلاح جذري لصوت وسرعة المتصفح المدمج (يوتيوب / يوتيوب ميوزك + AudioFocus لشانجان) + واجهة تسلا FSD بسيارة شانجان المفرّغة وربط EPS/OBD2 🔊⚡",
+      "version": "1.1.57",
+      "versionCode": 198,
       "size": "9.9 MB",
       "category": "system",
       "featured": true,
-      "sha256": "ba5f44d63d6157876949523a1a53422c11741ee0c516a4c59cef72ac6934fa56",
+      "sha256": "dae96ae20f52223c3449ca5f6633c06ae684dc87bcfd48e97e50defe744a2283",
       "changelog": [
-        "سيارة شانجان إيدو بلس المفرّغة الحقيقية بدقة عالية + طريق تسلا FSD هندسي نظيف بالكامل بدون أي أنوار أو توهجات وهمية.",
-        "كشف نوع الطريق الحي (حارة / شارع رئيسي / طريق سريع) + ربط OBD2 حي + محرك تخفيف المعالج الذكي."
+        "إصلاح جذري لتعليق المتصفح الداخلي وخروج الصوت على شاشة شانجان Android 9 (توافق يوتيوب + AudioFocus + إزالة تجميد WebView المشترك).",
+        "يشمل واجهة تسلا FSD الليلية بسيارة شانجان المفرّغة + الطريق النظيف + محاكاة اللف وربط EPS/OBD2."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
@@ -35,6 +35,24 @@
       ],
       "icon": "img/icon_eadonav.png",
       "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
+    },
+    {
+      "id": "cromite_browser",
+      "pkg": "org.cromite.cromite",
+      "name": "🌐 متصفح Cromite الأقوى (تثبيت اختياري — بدون إعلانات)",
+      "desc": "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 المستقل + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي ويب — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
+      "version": "138.0.7204.184",
+      "versionCode": 720418404,
+      "size": "137.0 MB",
+      "category": "media",
+      "featured": true,
+      "sha256": "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
+      "changelog": [
+        "محرك Chromium 138 حقيقي مستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
+        "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + تشغيل الصوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
     }
   ]
 }
