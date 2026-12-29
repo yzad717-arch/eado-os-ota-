@@ -2,19 +2,19 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1158",
+      "id": "eado_plus_os_v1159",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.58 APK — 9.9 MB)",
-      "desc": "النسخة الخفيفة السريعة (9.9 MB): ربط تلقائي بمتصفح Cromite السريع + بث اسم الأغنية للطبلون + واجهة تسلا FSD بسيارة شانجان المفرّغة وربط EPS/OBD2 ⚡",
-      "version": "1.1.58",
-      "versionCode": 199,
-      "size": "9.9 MB",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.59 APK — 9.6 MB)",
+      "desc": "النسخة الخفيفة الصافية (9.6 MB): بعد إزالة واجهة تسلا FSD + إصلاحات الصوت للمتصفح + بث الطبلون + محرك تخفيف المعالج الذكي + EadoDrop ⚡",
+      "version": "1.1.59",
+      "versionCode": 200,
+      "size": "9.6 MB",
       "category": "system",
       "featured": true,
-      "sha256": "d5380c2165ff288eeb2118ff36fd7dbece7166c90b0e7d46a7937447f65c7009",
+      "sha256": "4902bea972f29651c082e8f836dedf24fb0f66d1d1b68ac240d7ccf67e28f836",
       "changelog": [
-        "نسخة خفيفة سريعة التحميل (9.9 MB) مع ربط تلقائي بمتصفح Cromite (يُثبّت مرة واحدة فقط) وبث اسم الأغنية للطبلون.",
-        "يشمل واجهة تسلا FSD الليلية بسيارة شانجان المفرّغة + الطريق النظيف + محاكاة اللف وربط EPS/OBD2."
+        "إزالة واجهة تسلا FSD بالكامل لتخفيف الحجم والذاكرة على شاشة شانجان.",
+        "يشمل بث اسم الأغنية للطبلون + إصلاحات الصوت للمتصفح + NewPipe في المتجر."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
