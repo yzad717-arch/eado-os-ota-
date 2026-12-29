@@ -2,22 +2,40 @@
   "updated": "2026-12-29",
   "apps": [
     {
-      "id": "eado_plus_os_v1157",
+      "id": "eado_plus_os_v1158",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.57 — مع محرك المتصفح الحديث GeckoView)",
-      "desc": "النسخة الموحّدة الكاملة: محرك Mozilla GeckoView 128 الحديث مدمج داخل إيدو بلس (يوتيوب + يوتيوب ميوزك + سبوتيفاي بصوت بالخلفية بدون تطبيق خارجي) + واجهة تسلا FSD بسيارة شانجان المفرّغة وربط EPS/OBD2 ⚡",
-      "version": "1.1.57",
-      "versionCode": 198,
-      "size": "85.3 MB",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.58 APK — 9.9 MB)",
+      "desc": "النسخة الخفيفة السريعة (9.9 MB): ربط تلقائي بمتصفح Cromite السريع + بث اسم الأغنية للطبلون + واجهة تسلا FSD بسيارة شانجان المفرّغة وربط EPS/OBD2 ⚡",
+      "version": "1.1.58",
+      "versionCode": 199,
+      "size": "9.9 MB",
       "category": "system",
       "featured": true,
-      "sha256": "39750ad8b63219b17132c9fa0a5455033157a70e7ae3d6fc5cdd77ba39163912",
+      "sha256": "d5380c2165ff288eeb2118ff36fd7dbece7166c90b0e7d46a7937447f65c7009",
       "changelog": [
-        "دمج محرك Mozilla GeckoView 128 ESR (arm64) مباشرةً داخل إيدو بلس OS لتشغيل يوتيوب ويوتيوب ميوزك وسبوتيفاي بصوت فوري في الخلفية بدون أي تطبيق خارجي.",
+        "نسخة خفيفة سريعة التحميل (9.9 MB) مع ربط تلقائي بمتصفح Cromite (يُثبّت مرة واحدة فقط) وبث اسم الأغنية للطبلون.",
         "يشمل واجهة تسلا FSD الليلية بسيارة شانجان المفرّغة + الطريق النظيف + محاكاة اللف وربط EPS/OBD2."
       ],
       "icon": "img/app_icon.png",
-      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/EadoPlus_OS.apk"
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
+    },
+    {
+      "id": "cromite_browser",
+      "pkg": "org.cromite.cromite",
+      "name": "🌐 متصفح Cromite الأقوى (يُثبّت مرة واحدة — بدون إعلانات)",
+      "desc": "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
+      "version": "138.0.7204.184",
+      "versionCode": 720418404,
+      "size": "137.0 MB",
+      "category": "media",
+      "featured": true,
+      "sha256": "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
+      "changelog": [
+        "محرك Chromium 138 حديث ومستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
+        "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + صوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
     },
     {
       "id": "here_wego",
