@@ -2,19 +2,19 @@
   "updated": "2026-12-30",
   "apps": [
     {
-      "id": "eado_plus_os_v1163",
+      "id": "eado_plus_os_v1164",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.63 APK — 9.7 MB)",
-      "desc": "الإصدار الاحترافي الكامل (9.7 MB): حزمة OBD-II PRO (6 ميزات قراءة آمنة + Focus Mode + Polling Pause + SharedPreferences + جاهزية السفر) + فاحص النظام المفتوح (Read-Only + Diff) ⚡",
-      "version": "1.1.63",
-      "versionCode": 204,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.64 APK — 9.7 MB)",
+      "desc": "النسخة الفاخرة الأحدث (9.7 MB): واجهة إيدو بلس 2027 (Bento UI القابلة للتخصيص) + أيقونات CarPlay/Android Auto الحقيقية في جميع الواجهات + صفحة سيارتي بتصميم Uiverse الاحترافي الخفيف + حزمة OBD-II PRO ✨",
+      "version": "1.1.64",
+      "versionCode": 205,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "ccd56e776fd46e00d07f94590030feed0d8001829b516ad13dacb7042d5d5b45",
+      "sha256": "78ac1d01ef61ffd6abe20a3ae3d6cc2a67a5f0fd12bbb464b4f07518350582e2",
       "changelog": [
-        "حزمة OBD-II PRO (6 ميزات قراءة آمنة + حارس البطارية والدينمو + 0-100 + العدادات الرياضية + البنزين بالريال + قاموس الأعطال + جاهزية السفر).",
-        "Focus Mode للأداء + Polling Pause + الحفظ الدائم في SharedPreferences + فاحص النظام المفتوح Read-Only."
+        "واجهة إيدو بلس 2027 (Bento UI) القابلة للتخصيص + ثيمات Eco / Normal / Sport + خريطة حية 3D.",
+        "أيقونات Apple CarPlay و Android Auto الحقيقية في جميع الواجهات + ترقية صفحة سيارتي بأسلوب Uiverse.io الخفيف."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
