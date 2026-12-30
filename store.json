@@ -2,16 +2,16 @@
   "updated": "2026-12-30",
   "apps": [
     {
-      "id": "eado_plus_os_v1172",
+      "id": "eado_plus_os_v1173",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.72 APK — 9.7 MB)",
-      "desc": "النسخة الأحدث (9.7 MB): بوابة الجوال المعمارية الفاخرة وفق معايير gemini-frontend-design + Uiverse.io (بدون بطاقات متداخلة أو شارات زينة) + سجل الرحلات وخزنة الداش كام أوفلاين ✨🚘",
-      "version": "1.1.72",
-      "versionCode": 213,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.73 APK — 9.7 MB)",
+      "desc": "النسخة الأحدث (9.7 MB): بوابة الجوال المعمارية الموحدة في جميع التبويبات + سجل الرحلات وخزنة الداش كام أوفلاين + عداد السرعة الرياضي + مشغّل Glow المدمج 🛠️✨",
+      "version": "1.1.73",
+      "versionCode": 214,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "b8959dd761083a53582397816f5504bb7b704be2b8e3f78ad76a2dd486934fd3",
+      "sha256": "cd9c950e8fadbb8d1f23b8fcb8cb8e1c3876b7bc7c59ebef448f2ea43d0e54d8",
       "changelog": [
         "مشغّل الأغاني وراديو مكة المكرمة بتصميم Glow الأسود الفاخر (Uiverse.io) بذبذبات GPU خفيفة تعمل فقط عند التشغيل.",
         "يشمل ويدجت الطقس البنفسجي + الساعة الداكنة + واجهة 2027 Bento UI + أيقونات CarPlay/Android Auto الحقيقية + OBD-II PRO."
