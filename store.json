@@ -2,16 +2,16 @@
   "updated": "2026-12-30",
   "apps": [
     {
-      "id": "eado_plus_os_v1167",
+      "id": "eado_plus_os_v1168",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.67 APK — 9.7 MB)",
-      "desc": "النسخة الأحدث (9.7 MB): مشغّل الصوت وراديو مكة المكرمة بتصميم Glow المدمج (صف واحد + شريط توهج نحيف) + الطقس البنفسجي + الساعة الكحلية + واجهة 2027 Bento UI + CarPlay/Android Auto 🎵🕋",
-      "version": "1.1.67",
-      "versionCode": 208,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.68 APK — 9.7 MB)",
+      "desc": "النسخة الأحدث (9.7 MB): عداد السرعة الرياضي المدمج بحلقة SVG متوهجة + مشغّل الصوت والقرآن Glow المدمج + الطقس البنفسجي + الساعة الكحلية + واجهة 2027 Bento UI + CarPlay/Android Auto ⚡🏎️",
+      "version": "1.1.68",
+      "versionCode": 209,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "35cd3cb812af6982584486f05e9a52cbae3d963e26800017f20f72e2cd7b5de9",
+      "sha256": "812c01e469ebc03417e725d00f415582838c7efd30859d8787a1ace070cbf3dd",
       "changelog": [
         "مشغّل الأغاني وراديو مكة المكرمة بتصميم Glow الأسود الفاخر (Uiverse.io) بذبذبات GPU خفيفة تعمل فقط عند التشغيل.",
         "يشمل ويدجت الطقس البنفسجي + الساعة الداكنة + واجهة 2027 Bento UI + أيقونات CarPlay/Android Auto الحقيقية + OBD-II PRO."
