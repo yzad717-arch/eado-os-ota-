@@ -2,19 +2,19 @@
   "updated": "2026-12-30",
   "apps": [
     {
-      "id": "eado_plus_os_v1164",
+      "id": "eado_plus_os_v1165",
       "pkg": "com.eado.plusos",
-      "name": "تحديث إيدو بلس OS الكامل (v1.1.64 APK — 9.7 MB)",
-      "desc": "النسخة الفاخرة الأحدث (9.7 MB): واجهة إيدو بلس 2027 (Bento UI القابلة للتخصيص) + أيقونات CarPlay/Android Auto الحقيقية في جميع الواجهات + صفحة سيارتي بتصميم Uiverse الاحترافي الخفيف + حزمة OBD-II PRO ✨",
-      "version": "1.1.64",
-      "versionCode": 205,
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.65 APK — 9.7 MB)",
+      "desc": "النسخة الأحدث (9.7 MB): ويدجت الطقس المائل البنفسجي + ويدجت الساعة الداكنة الفاخرة من Uiverse.io في جميع الواجهات + واجهة إيدو بلس 2027 (Bento UI) + أيقونات CarPlay/Android Auto الحقيقية + صفحة سيارتي الجديدة ⛅🌙",
+      "version": "1.1.65",
+      "versionCode": 206,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "78ac1d01ef61ffd6abe20a3ae3d6cc2a67a5f0fd12bbb464b4f07518350582e2",
+      "sha256": "3eca9ba6a49557ecbd1fb4644b1c920d9cafb7ba1076663d5c4de156b944d51d",
       "changelog": [
-        "واجهة إيدو بلس 2027 (Bento UI) القابلة للتخصيص + ثيمات Eco / Normal / Sport + خريطة حية 3D.",
-        "أيقونات Apple CarPlay و Android Auto الحقيقية في جميع الواجهات + ترقية صفحة سيارتي بأسلوب Uiverse.io الخفيف."
+        "ويدجت الطقس البنفسجي المائل + ويدجت الساعة الداكنة الفاخرة (Uiverse.io) في جميع الواجهات.",
+        "يشمل واجهة 2027 Bento UI + أيقونات CarPlay/Android Auto الحقيقية + صفحة سيارتي الجديدة + OBD-II PRO."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"

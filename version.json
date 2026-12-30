@@ -1,15 +1,14 @@
 {
-  "versionCode": 205,
-  "version": "1.1.64",
+  "versionCode": 206,
+  "version": "1.1.65",
   "date": "2026-12-30",
-  "title": "واجهة إيدو بلس 2027 (Bento UI) + أيقونات CarPlay/Android Auto الحقيقية + ترقية صفحة سيارتي بأسلوب Uiverse ✨",
+  "title": "ويدجت الطقس البنفسجي + الساعة الداكنة الفاخرة من Uiverse.io في جميع الواجهات ⛅🌙",
   "changelog": [
-    "إضافة واجهة «إيدو بلس 2027 (Bento UI)» العصرية القابلة للتخصيص: خريطة حية 3D، الطقس والساعة، OBD-II والرحلة، المشغّل والبلوتوث، واختصارات Quick Dock 2027 مع ثيمات Eco / Normal / Sport وإظهار/إخفاء أي بطاقة.",
-    "إضافة أيقونات Apple CarPlay و Android Auto الحقيقية في الشريط العلوي الدائم (تظهر في جميع الواجهات الـ 12) + نافذة ربط الجوال السريعة + اختصارات 2027.",
-    "ترقية تصميم صفحة «سيارتي» بالكامل بأسلوب Uiverse.io الاحترافي الخفيف (بطاقة رأس فاخرة + تبويبات تصفية مقطّعة + 8 أزرار وكالة ثلاثية الأبعاد + مفاتيح تبديل عصرية).",
-    "يشمل جميع مزايا v1.1.63 (حزمة OBD-II PRO المحمية بكود التفعيل + Focus Mode + Polling Pause + SharedPreferences + فاحص النظام المفتوح)."
+    "تطبيق ويدجت الطقس البنفسجي المائل من Uiverse.io (sahilxkhadka/rotten-sloth-50) بأيقونة طقس حية بارزة تتبدل تلقائياً حسب الجو في جميع الواجهات الرئيسية.",
+    "تطبيق ويدجت الساعة الداكنة الفاخرة من Uiverse.io (akshat-patel28/light-otter-66) بتدرج كحلي أنيق وهلال ونجوم بجانب ويدجت الطقس بتناسق تام.",
+    "توافق 100% مع Android 9 WebView بدون أي تأثير على الأداء أو الرام."
   ],
   "analyticsUrl": "https://eado-stats.yzad717.workers.dev",
-  "zipSha256": "c53f9579dd94d45d6b8f5ef9f2853513740a530cdba4a074e8868773c482c50d",
+  "zipSha256": "fc7518667c697859d09b7d2fe33dc26f8d26fc2fcb3dc3e1481fd6f106c2a4e1",
   "zipUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/web_update.zip"
 }
