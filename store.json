@@ -1,77 +1,78 @@
 {
-    "updated":  "2026-12-31",
-    "apps":  [
-                 {
-                     "id":  "eado_plus_os_v1174",
-                     "pkg":  "com.eado.plusos",
-                     "name":  "تحديث إيدو بلس OS الكامل (v1.1.74 APK — 9.7 MB)",
-                     "desc":  "النسخة الأحدث (9.7 MB): تحديث فاحص النظام المفتوح (القسم 5 + تصدير ZIP + مشاركة الواي فاي للآيفون) + بوابة الجوال الرسمية + عداد السرعة الرياضي + مشغّل Glow المدمج 🔎📦📶",
-                     "version":  "1.1.74",
-                     "versionCode":  215,
-                     "size":  "9.7 MB",
-                     "category":  "system",
-                     "featured":  true,
-                     "sha256":  "3aa779b8bea7b07bf51bb71940fab1460e1b2da657a61d22ee5efb768a41259f",
-                     "changelog":  [
-                                       "مشغّل الأغاني وراديو مكة المكرمة بتصميم Glow الأسود الفاخر (Uiverse.io) بذبذبات GPU خفيفة تعمل فقط عند التشغيل.",
-                                       "يشمل ويدجت الطقس البنفسجي + الساعة الداكنة + واجهة 2027 Bento UI + أيقونات CarPlay/Android Auto الحقيقية + OBD-II PRO."
-                                   ],
-                     "icon":  "img/app_icon.png",
-                     "apkUrl":  "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
-                 },
-                 {
-                     "id":  "cromite_browser",
-                     "pkg":  "org.cromite.cromite",
-                     "name":  "🌐 متصفح Cromite السريع (بدون إعلانات)",
-                     "desc":  "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 المستقل + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي ويب — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
-                     "version":  "138.0.7204.184",
-                     "versionCode":  720418404,
-                     "size":  "137.0 MB",
-                     "category":  "media",
-                     "featured":  true,
-                     "sha256":  "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
-                     "changelog":  [
-                                       "محرك Chromium 138 حديث ومستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
-                                       "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + صوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
-                                   ],
-                     "icon":  "img/app_icon.png",
-                     "apkUrl":  "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
-                 },
-                 {
-                     "id":  "here_wego",
-                     "pkg":  "com.here.app.maps",
-                     "name":  "خرائط HERE WeGo (بدون خدمات جوجل)",
-                     "desc":  "خرائط وملاحة احترافية للسيارات تعمل 100% بدون خدمات جوجل — تدعم تحميل خريطة السعودية أوفلاين، الزحمة الحية، والتوجيه الصوتي العربي (موقّعة بشهادة شانجان)",
-                     "version":  "4.19.310",
-                     "versionCode":  419310,
-                     "size":  "74.4 MB",
-                     "category":  "nav",
-                     "defaultNav":  true,
-                     "changelog":  [
-                                       "ملاحة أوفلاين كاملة لخريطة السعودية والخليج بدون خدمات جوجل.",
-                                       "توجيه صوتي عربي واضح ومتوافق 100% مع شاشة شانجان Android 9."
-                                   ],
-                     "icon":  "img/icon_eadonav.png",
-                     "apkUrl":  "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
-                 },
-                 {
-                     "id":  "eado_plus_os_win_test",
-                     "pkg":  "com.eado.plusos",
-                     "name":  "🚗 إيدو بلس OS — النسخة الخاصة (السرعة + البنزين + تجربة درايش)",
-                     "desc":  "نسخة خاصة: سرعة السيارة الحقيقية (vehicleSpeed) + مؤشر البنزين الحقيقي (oilRemaining) + فاحص النظام الموسّع (72 مفتاحاً) + نافذة تجربة أخيرة مختصرة للدرايش (EN/ZH + المساعد الصوتي).",
-                     "version":  "1.1.74-sys2",
-                     "versionCode":  215,
-                     "size":  "9.7 MB",
-                     "category":  "system",
-                     "featured":  true,
-                     "sha256":  "99a878ed2280975816c12b72044c1bacd9687050f72f9f61adccda949455b4d2",
-                     "changelog":  [
-                                       "إضافة نافذة تجربة درايش مختصرة (محاولة أخيرة): أزرار EN/ZH لفتح وإغلاق دريشة السائق + فتح المساعد الصوتي الرسمي + عرض IFLY_TTS_ROLE.",
-                                       "إبقاء مؤشر البنزين المتبقي الحقيقي (oilRemaining) في الشريط العلوي بألوان تنبيه ذكية.",
-                                       "إبقاء ربط سرعة السيارة الحقيقية (vehicleSpeed) بالعداد الرئيسي وفاحص النظام المفتوح الموسّع (72 مفتاحاً)."
-                                   ],
-                     "icon":  "img/app_icon.png",
-                     "apkUrl":  "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Windows_Test.apk"
-                 }
-             ]
+  "updated": "2026-12-31",
+  "apps": [
+    {
+      "id": "eado_plus_os_v1175",
+      "pkg": "com.eado.plusos",
+      "name": "تحديث إيدو بلس OS الكامل (v1.1.75 APK — 9.7 MB)",
+      "desc": "النسخة العادية النظيفة (9.7 MB): إزالة جميع أزرار الفحص التجريبية + ربط سرعة السيارة الحقيقية (vehicleSpeed) ومؤشر البنزين (oilRemaining) + جميع ميزات إيدو بلس OS.",
+      "version": "1.1.75",
+      "versionCode": 216,
+      "size": "9.7 MB",
+      "category": "system",
+      "featured": true,
+      "sha256": "4db61f86f1ccdbd510afb045ca1e61ce2afb2b04059a614a01dc7e76e5958a9c",
+      "changelog": [
+        "إزالة جميع أزرار الفحص التجريبية (فحص 4G، فحص شامل، النظام المفتوح، تجربة درايش) لتبسيط الواجهة العادية.",
+        "ربط سرعة السيارة الحقيقية (vehicleSpeed) ومؤشر البنزين المتبقي (oilRemaining) في الشريط العلوي (قراءة فقط 100%).",
+        "الإبقاء على جميع ميزات إيدو بلس OS الأساسية وميزات OBD-II PRO كما هي."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Signed.apk"
+    },
+    {
+      "id": "cromite_browser",
+      "pkg": "org.cromite.cromite",
+      "name": "🌐 متصفح Cromite السريع (بدون إعلانات)",
+      "desc": "أقوى وأسرع متصفح لشاشة شانجان Android 9 (محرك Chromium 138 المستقل + مانع إعلانات يوتيوب مدمج + صوت بالخلفية لليوتيوب وسبوتيفاي ويب — موقّع بشهادة شانجان ويرتبط تلقائياً بأزرار إيدو بلس)",
+      "version": "138.0.7204.184",
+      "versionCode": 720418404,
+      "size": "137.0 MB",
+      "category": "media",
+      "featured": true,
+      "sha256": "a976bf4a77123fa7b88a0f7af89360034a11be862a77e5af4f6d014b0e649b1c",
+      "changelog": [
+        "محرك Chromium 138 حديث ومستقل عن WebView شانجان القديم (يدعم Android 8/9 arm64-v8a 100%).",
+        "مانع إعلانات مدمج ليوتيوب ويوتيوب ميوزك + صوت في الخلفية + ربط تلقائي بضغطة زر داخل إيدو بلس OS."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/Cromite_Changan_Signed.apk"
+    },
+    {
+      "id": "here_wego",
+      "pkg": "com.here.app.maps",
+      "name": "خرائط HERE WeGo (بدون خدمات جوجل)",
+      "desc": "خرائط وملاحة احترافية للسيارات تعمل 100% بدون خدمات جوجل — تدعم تحميل خريطة السعودية أوفلاين، الزحمة الحية، والتوجيه الصوتي العربي (موقّعة بشهادة شانجان)",
+      "version": "4.19.310",
+      "versionCode": 419310,
+      "size": "74.4 MB",
+      "category": "nav",
+      "defaultNav": true,
+      "changelog": [
+        "ملاحة أوفلاين كاملة لخريطة السعودية والخليج بدون خدمات جوجل.",
+        "توجيه صوتي عربي واضح ومتوافق 100% مع شاشة شانجان Android 9."
+      ],
+      "icon": "img/icon_eadonav.png",
+      "apkUrl": "https://github.com/yzad717-arch/eado-os-ota-/releases/download/store-v1/HERE_WeGo_Changan_Signed.apk"
+    },
+    {
+      "id": "eado_plus_os_win_test",
+      "pkg": "com.eado.plusos",
+      "name": "🚗 إيدو بلس OS — النسخة الخاصة (السرعة + البنزين + تجربة درايش)",
+      "desc": "نسخة خاصة: سرعة السيارة الحقيقية (vehicleSpeed) + مؤشر البنزين الحقيقي (oilRemaining) + فاحص النظام الموسّع (72 مفتاحاً) + نافذة تجربة أخيرة مختصرة للدرايش (EN/ZH + المساعد الصوتي).",
+      "version": "1.1.74-sys2",
+      "versionCode": 215,
+      "size": "9.7 MB",
+      "category": "system",
+      "featured": true,
+      "sha256": "99a878ed2280975816c12b72044c1bacd9687050f72f9f61adccda949455b4d2",
+      "changelog": [
+        "إضافة نافذة تجربة درايش مختصرة (محاولة أخيرة): أزرار EN/ZH لفتح وإغلاق دريشة السائق + فتح المساعد الصوتي الرسمي + عرض IFLY_TTS_ROLE.",
+        "إبقاء مؤشر البنزين المتبقي الحقيقي (oilRemaining) في الشريط العلوي بألوان تنبيه ذكية.",
+        "إبقاء ربط سرعة السيارة الحقيقية (vehicleSpeed) بالعداد الرئيسي وفاحص النظام المفتوح الموسّع (72 مفتاحاً)."
+      ],
+      "icon": "img/app_icon.png",
+      "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Windows_Test.apk"
+    }
+  ]
 }
