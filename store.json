@@ -58,19 +58,18 @@
     {
       "id": "eado_plus_os_win_test",
       "pkg": "com.eado.plusos",
-      "name": "⚡ إيدو بلس OS — النسخة الخاصة (واجهة تسلا 2 المنقسمة)",
-      "desc": "واجهة تسلا 2 الجديدة (نسخة خاصة): ثلثا الشاشة خريطة حية + ثلث ثابت فيه مجسم الإيدو بلس المتحرك، السرعة الحقيقية (vehicleSpeed) بخط عملاق، علامة السرعة النظامية، شارة القير (P/R/N/D)، وشريط البنزين الحقيقي (oilRemaining).",
-      "version": "1.1.75-tesla2",
+      "name": "⚡ إيدو بلس OS — النسخة الخاصة (تسلا 2 + وسائط الطبلون)",
+      "desc": "النسخة الخاصة: ترقية عرض الوسائط والغلاف في الطبلون (Notification.MediaStyle + MediaMetadata الكاملة + جسر البث لتطبيقات Cromite وSpotify) + واجهة تسلا 2 المنقسمة + أزرار الفحص والسرعة والبنزين الحقيقي.",
+      "version": "1.1.75-media",
       "versionCode": 216,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "b3dce1cb393e7d67b200d1f363e402c97d756e3a1e159af0f7fdcf94ebe3a516",
+      "sha256": "53f8dbc6bf3baff521a6d0c142ff43e9f82a9058cdbe16a6e3da2b7ba22a1768",
       "changelog": [
-        "إضافة واجهة «تسلا 2» المنقسمة الجديدة: ثلثا الشاشة خريطة حية ناعمة + ثلث ثابت داكن فاخر للسيارة والعدادات.",
-        "إرجاع أزرار الفحص (فحص 4G، فحص شامل، النظام المفتوح، تجربة درايش) في النسخة الخاصة فقط من «سيارتي».",
-        "مجسّم الإيدو بلس في المنتصف يتحرك ويميل بسلاسة (GPU) مع الانعطاف والسرعة وخطوط طريق متحركة.",
-        "سرعة السيارة الحقيقية (vehicleSpeed) بخط عملاق + السرعة النظامية + شارة القير الذكية (P/R/N/D) + شريط البنزين الحقيقي (oilRemaining)."
+        "ترقية MediaSession بإشعار Notification.MediaStyle رسمي وحقول DISPLAY_TITLE/SUBTITLE/DURATION لراديو مكة والمتصفح الداخلي.",
+        "إضافة جسر بث قياسي (com.android.music.metachanged) في MediaTrackerService لتمرير بيانات تطبيقات Cromite ويوتيوب وSpotify.",
+        "الإبقاء على واجهة «تسلا 2» المنقسمة + أزرار الفحص (4G / شامل / النظام المفتوح / تجربة درايش) + السرعة والبنزين الحقيقي."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Windows_Test.apk"
