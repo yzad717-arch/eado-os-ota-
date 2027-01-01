@@ -58,18 +58,18 @@
     {
       "id": "eado_plus_os_win_test",
       "pkg": "com.eado.plusos",
-      "name": "⚡ إيدو بلس OS — النسخة الخاصة (تسلا 2 + وسائط الطبلون)",
-      "desc": "النسخة الخاصة: ترقية عرض الوسائط والغلاف في الطبلون (Notification.MediaStyle + MediaMetadata الكاملة + جسر البث لتطبيقات Cromite وSpotify) + واجهة تسلا 2 المنقسمة + أزرار الفحص والسرعة والبنزين الحقيقي.",
-      "version": "1.1.75-media",
+      "name": "⚡ إيدو بلس OS — النسخة الخاصة (القير الحقيقي + البنزين 8 شُرَط + تسلا 2)",
+      "desc": "النسخة الخاصة: ربط القير الحقيقي (P/R/N/D من sys.gear.r + c589_is_gear_reverse) + شُرَط البنزين الحقيقية 8/8 مثل الطبلون (oilRemaining) + سرعة السيارة الحقيقية (vehicleSpeed) + واجهة تسلا 2 + ترقية وسائط الطبلون + أزرار الفحص.",
+      "version": "1.1.75-sys3",
       "versionCode": 216,
       "size": "9.7 MB",
       "category": "system",
       "featured": true,
-      "sha256": "53f8dbc6bf3baff521a6d0c142ff43e9f82a9058cdbe16a6e3da2b7ba22a1768",
+      "sha256": "a5663d385153a7fe8ea43b04d5da0ae06992a2b8bd77283c531a56746b9e9240",
       "changelog": [
-        "ترقية MediaSession بإشعار Notification.MediaStyle رسمي وحقول DISPLAY_TITLE/SUBTITLE/DURATION لراديو مكة والمتصفح الداخلي.",
-        "إضافة جسر بث قياسي (com.android.music.metachanged) في MediaTrackerService لتمرير بيانات تطبيقات Cromite ويوتيوب وSpotify.",
-        "الإبقاء على واجهة «تسلا 2» المنقسمة + أزرار الفحص (4G / شامل / النظام المفتوح / تجربة درايش) + السرعة والبنزين الحقيقي."
+        "ربط القير الحقيقي (P / R / N / D) مباشرة من نظام السيارة (sys.gear.r + c589_is_gear_reverse) في الشريط العلوي وواجهة تسلا 2 وبطاقة السرعة.",
+        "تطوير مؤشر البنزين الحقيقي (oilRemaining) إلى 8 شُرَط مقسّمة مثل الطبلون في واجهة تسلا 2 وعرض (4/8) في الشريط العلوي مع تنبيه ذكي عند الانخفاض.",
+        "توسيع فلتر فاحص النظام ليشمل أوضاع القيادة (eco / sport / normal / mode) مع الإبقاء على ترقية وسائط الطبلون وأزرار الفحص."
       ],
       "icon": "img/app_icon.png",
       "apkUrl": "https://raw.githubusercontent.com/yzad717-arch/eado-os-ota-/main/EadoPlus_OS_Windows_Test.apk"
