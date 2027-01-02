@@ -1,0 +1,13 @@
+{
+  "name": "إيدو بلس — بوابة السيارة الأوفلاين",
+  "short_name": "إيدو بلس",
+  "description": "متابعة البنزين وموقع الموقف وسجل الرحلات وحالة شانجان إيدو بلس أوفلاين 100% حتى والسيارة مطفأة.",
+  "start_url": "./phone.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "dir": "rtl",
+  "lang": "ar"
+}
