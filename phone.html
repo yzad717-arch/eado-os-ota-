@@ -4,42 +4,54 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="إيدو بلس" />
-  <meta name="theme-color" content="#09090b" />
+  <meta name="theme-color" content="#f4f6f9" />
   <title>إيدو بلس — بوابة السيارة الأوفلاين</title>
   <link rel="manifest" href="./phone-manifest.json" />
   <style>
+    /* Option 3 — Apple / Porsche Editorial Light (الافتراضي) + وضع ليلي بلمسة واحدة */
     :root {
-      --bg: #09090b;
-      --surf: #141418;
-      --surf2: #1c1c22;
-      --line: rgba(255, 255, 255, 0.09);
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --pri: #3b82f6;
+      --bg: #f4f6f9;
+      --surf: #ffffff;
+      --surf2: #eef2f6;
+      --line: rgba(15, 23, 42, 0.08);
+      --text: #0b1220;
+      --muted: #64748b;
+      --pri: #0a84ff;
+      --pri-soft: rgba(10, 132, 255, 0.12);
       --em: #10b981;
+      --em-soft: rgba(16, 185, 129, 0.12);
       --amb: #f59e0b;
       --red: #ef4444;
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.06);
     }
-    html.light {
-      --bg: #f4f4f5;
-      --surf: #ffffff;
-      --surf2: #eef2f7;
-      --line: rgba(15, 23, 42, 0.10);
-      --text: #09090b;
-      --muted: #52525b;
+    html.dark {
+      --bg: #090b10;
+      --surf: #141720;
+      --surf2: #1c202c;
+      --line: rgba(255, 255, 255, 0.09);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --pri: #0a84ff;
+      --pri-soft: rgba(10, 132, 255, 0.18);
+      --em: #34d399;
+      --em-soft: rgba(16, 185, 129, 0.16);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
       margin: 0;
-      padding: calc(14px + env(safe-area-inset-top)) 14px calc(28px + env(safe-area-inset-bottom));
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      padding: calc(14px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom));
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Tahoma, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
     }
-    .wrap { max-width: 500px; margin: 0 auto; }
+    .wrap { max-width: 440px; margin: 0 auto; }
+
+    /* الترويسة بأسلوب Apple Editorial */
     .hdr {
       display: flex;
       align-items: center;
@@ -47,124 +59,349 @@
       gap: 10px;
       margin-bottom: 14px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; }
-    .brand-dot {
-      width: 38px; height: 38px; border-radius: 11px;
-      background: linear-gradient(135deg, #2563eb, #0ea5e9);
-      display: flex; align-items: center; justify-content: center;
-      color: #fff; font-weight: 900; font-size: 16px;
+    .hdr-title h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
     }
-    .brand h1 { margin: 0; font-size: 18px; font-weight: 900; }
-    .brand small { display: block; font-size: 12px; color: var(--muted); }
-    .hdr-btns { display: flex; gap: 6px; }
+    .hdr-sub {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--em);
+      display: inline-block;
+    }
+    .theme-pill {
+      border: 1px solid var(--line);
+      background: var(--surf);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease;
+    }
+    .theme-pill:active { transform: scale(0.95); }
+
+    /* البطاقة الأساسية بأسلوب Porsche / Apple Editorial */
+    .card {
+      background: var(--surf);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    /* بطاقة السيارة الحقيقية — شانجان إيدو بلس 2025 */
+    .hero-card {
+      padding: 0;
+      overflow: hidden;
+    }
+    .hero-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0b1220;
+      overflow: hidden;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(9, 13, 22, 0.08) 0%, rgba(9, 13, 22, 0) 45%, rgba(9, 13, 22, 0.72) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 14px;
+    }
+    .hero-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .gear-badge {
+      min-width: 34px;
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #0b1220;
+      font-size: 16px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
+    }
+    .off-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(11, 18, 32, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .hero-car-name {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .hero-car-sub {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hero-body {
+      padding: 14px 16px 16px;
+    }
+
+    /* الأزرار بأسلوب Apple Pill */
     .btn {
       border: 1px solid var(--line);
       background: var(--surf2);
       color: var(--text);
-      border-radius: 9px;
-      padding: 9px 13px;
-      font-size: 13px;
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-size: 13.5px;
       font-weight: 800;
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      transition: transform 0.16s ease;
+      gap: 7px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .btn:active { transform: translateY(-2px); }
-    .btn.pri { background: #2563eb; border-color: #2563eb; color: #fff; }
-    .btn.ok { background: #059669; border-color: #059669; color: #fff; }
+    .btn:active { transform: scale(0.97); }
+    .btn.pri {
+      background: var(--pri);
+      border-color: var(--pri);
+      color: #ffffff;
+    }
+    .btn.soft {
+      background: var(--pri-soft);
+      border-color: transparent;
+      color: var(--pri);
+    }
     .btn.full { width: 100%; }
-    .card {
-      background: var(--surf);
+    .btn.sm { padding: 6px 12px; font-size: 12px; }
+
+    .ip-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .ip-in {
+      flex: 1;
       border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 14px;
+      background: var(--surf2);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      direction: ltr;
+      outline: none;
+    }
+    .ip-in:focus { border-color: var(--pri); }
+
+    /* عناوين البطاقات */
+    .card-h {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
       margin-bottom: 12px;
     }
-    .card-h {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 8px; margin-bottom: 10px;
+    .card-h h2 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
     }
-    .card-h h2 { margin: 0; font-size: 15px; font-weight: 900; }
-    .tag {
-      font-size: 11px; font-weight: 800; padding: 3px 9px;
-      border-radius: 999px; background: var(--surf2); color: var(--muted);
-      border: 1px solid var(--line);
+    .meta-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--muted);
     }
-    .tag.ok { background: rgba(16, 185, 129, 0.15); color: #34d399; border-color: rgba(16, 185, 129, 0.35); }
-    .fuel-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-    .fuel-km { font-size: 28px; font-weight: 900; color: var(--em); direction: ltr; }
-    .fuel-sub { font-size: 12.5px; color: var(--muted); }
-    .fuel-segs { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; margin: 10px 0 8px; direction: ltr; }
-    .fuel-seg { height: 11px; border-radius: 4px; background: var(--surf2); border: 1px solid var(--line); }
-    .fuel-seg.g { background: var(--em); border-color: rgba(16, 185, 129, 0.55); }
-    .fuel-seg.a { background: var(--amb); border-color: rgba(245, 158, 11, 0.55); }
-    .fuel-seg.r { background: var(--red); border-color: rgba(239, 68, 68, 0.55); }
-    .pills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
-    .pill {
-      padding: 8px 10px; border-radius: 10px; background: var(--surf2);
-      border: 1px solid var(--line); font-size: 12.5px; font-weight: 700;
-      display: flex; justify-content: space-between; align-items: center;
+
+    /* البنزين والمدى المقدر */
+    .fuel-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
     }
-    .pill b { color: var(--muted); font-weight: 800; }
-    .pill.on b { color: #34d399; }
-    .row { display: flex; gap: 8px; }
-    .row > * { flex: 1; }
-    .trip-item {
-      padding: 10px; border-radius: 11px; background: var(--surf2);
-      border: 1px solid var(--line); margin-top: 8px;
+    .fuel-km {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      direction: ltr;
     }
-    .trip-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; }
-    .trip-meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
-    .ip-row { display: flex; gap: 6px; margin-top: 8px; }
-    .ip-in {
-      flex: 1; border: 1px solid var(--line); background: var(--surf2); color: var(--text);
-      border-radius: 9px; padding: 9px 10px; font-size: 13px; direction: ltr;
+    .fuel-sub {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .fuel-segs {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+      direction: ltr;
+    }
+    .fuel-seg {
+      height: 10px;
+      border-radius: 999px;
+      background: var(--surf2);
+    }
+    .fuel-seg.g { background: var(--em); }
+    .fuel-seg.a { background: var(--amb); }
+    .fuel-seg.r { background: var(--red); }
+
+    /* موقع الوقوف */
+    .park-coords {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      direction: ltr;
+      text-align: right;
+      margin-bottom: 12px;
+    }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+    /* حالة الأنظمة (قراءة فقط) */
+    .sys-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .sys-item {
+      padding: 11px 12px;
+      border-radius: 14px;
+      background: var(--surf2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .sys-item b {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+    .sys-item.on b { color: var(--em); }
+
+    /* سجل الرحلات */
+    .trip-row {
+      padding: 11px 12px;
+      border-radius: 14px;
+      background: var(--surf2);
+      margin-top: 8px;
+    }
+    .trip-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+    .trip-dist { color: var(--pri); }
+    .trip-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    .install-note {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+      text-align: center;
+      padding: 4px 8px;
     }
     .toast {
-      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-      background: #18181b; color: #fff; border: 1px solid rgba(255,255,255,0.16);
-      padding: 10px 16px; border-radius: 12px; font-size: 13px; font-weight: 800;
-      display: none; z-index: 99; max-width: 90%; text-align: center;
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0b1220;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      display: none;
+      z-index: 99;
+      max-width: 90%;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
     }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <!-- الترويسة -->
     <header class="hdr">
-      <div class="brand">
-        <div class="brand-dot">E+</div>
-        <div>
-          <h1>إيدو بلس</h1>
-          <small id="lastSyncTxt">بوابة السيارة الأوفلاين الدائمة</small>
-        </div>
+      <div class="hdr-title">
+        <h1>إيدو بلس</h1>
+        <div class="hdr-sub"><span class="live-dot"></span><span id="lastSyncTxt">يعمل أوفلاين 100%</span></div>
       </div>
-      <div class="hdr-btns">
-        <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">ثيم</button>
-      </div>
+      <button type="button" class="theme-pill" id="btnTheme" onclick="toggleTheme()">داكن</button>
     </header>
 
-    <!-- بطاقة الاتصال المباشر بالسيارة -->
-    <section class="card">
-      <div class="card-h">
-        <h2>الاتصال بشاشة السيارة</h2>
-        <span class="tag ok" id="pwaStateTag">يعمل أوفلاين 100%</span>
+    <!-- 1. بطاقة السيارة الحقيقية — شانجان إيدو بلس 2025 -->
+    <section class="card hero-card">
+      <div class="hero-media">
+        <img src="./eado_2025.jpg" alt="شانجان إيدو بلس 2025" />
+        <div class="hero-overlay">
+          <div class="hero-top-row">
+            <span class="gear-badge" id="gearTag">P</span>
+            <span class="off-pill" id="pwaStateTag">أوفلاين جاهز</span>
+          </div>
+          <div>
+            <div class="hero-car-name">شانجان إيدو بلس 2025</div>
+            <div class="hero-car-sub">Eado Plus 1.4T · 7DCT</div>
+          </div>
+        </div>
       </div>
-      <a id="btnOpenCarLive" href="http://192.168.43.1:8765" class="btn pri full">فتح التحكم المباشر بالسيارة (عند تشغيلها)</a>
-      <div class="ip-row">
-        <input id="carIpInput" class="ip-in" type="url" placeholder="http://192.168.43.1:8765" />
-        <button type="button" class="btn" onclick="saveCarUrl()">حفظ الرابط</button>
+      <div class="hero-body">
+        <a id="btnOpenCarLive" href="http://192.168.43.1:8787" class="btn pri full">فتح التحكم المباشر بالسيارة</a>
+        <div class="ip-row">
+          <input id="carIpInput" class="ip-in" type="url" placeholder="http://192.168.43.1:8787" />
+          <button type="button" class="btn sm soft" onclick="saveCarUrl()">حفظ الرابط</button>
+        </div>
       </div>
     </section>
 
-    <!-- بطاقة البنزين والمدى المقدر -->
+    <!-- 2. بطاقة البنزين والمدى المقدر -->
     <section class="card">
       <div class="card-h">
         <h2>البنزين والمدى المقدر</h2>
-        <button type="button" class="btn" style="padding:4px 9px;font-size:11.5px;" onclick="calibrateFuel()">معايرة التانكي</button>
+        <button type="button" class="btn sm soft" onclick="calibrateFuel()">معايرة التانكي</button>
       </div>
       <div class="fuel-top">
         <div class="fuel-sub" id="fuelBarsTxt">بانتظار أول مزامنة من السيارة</div>
@@ -176,59 +413,56 @@
       </div>
     </section>
 
-    <!-- بطاقة موقع وقوف السيارة -->
+    <!-- 3. بطاقة موقع وقوف السيارة -->
     <section class="card">
       <div class="card-h">
         <h2>موقع وقوف السيارة</h2>
-        <span class="tag" id="parkCoordTag">غير مسجل</span>
+        <span class="meta-tag" id="parkCoordTag">غير مسجل</span>
       </div>
-      <div class="row">
-        <button type="button" class="btn ok" onclick="openCarParkMap()">فتح في خرائط جوجل</button>
+      <div class="park-coords" id="parkCoordsSub">يُحفظ تلقائياً عند العودة إلى P أو عبر الزر أدناه</div>
+      <div class="row2">
+        <button type="button" class="btn pri" onclick="openCarParkMap()">فتح في خرائط جوجل</button>
         <button type="button" class="btn" onclick="savePhoneParkHere()">حفظ موقعي كموقف</button>
       </div>
     </section>
 
-    <!-- بطاقة أنظمة السيارة (آخر قراءة محفوظة) -->
+    <!-- 4. حالة أنظمة السيارة (قراءة فقط) -->
     <section class="card">
       <div class="card-h">
-        <h2>آخر حالة لأنظمة السيارة</h2>
-        <span class="tag" id="gearTag">القير: --</span>
+        <h2>حالة أنظمة السيارة</h2>
+        <span class="meta-tag">قراءة فقط</span>
       </div>
-      <div class="pills">
-        <div class="pill" id="pRec"><span>الداش كام</span><b>--</b></div>
-        <div class="pill" id="pLdw"><span>مغادرة المسار</span><b>--</b></div>
-        <div class="pill" id="pRad"><span>كاميرا الحساسات</span><b>--</b></div>
-        <div class="pill" id="pTrn"><span>كاميرا الإشارة</span><b>--</b></div>
+      <div class="sys-grid">
+        <div class="sys-item" id="pRec"><span>الداش كام</span><b>--</b></div>
+        <div class="sys-item" id="pLdw"><span>مغادرة المسار</span><b>--</b></div>
+        <div class="sys-item" id="pRad"><span>كاميرا الحساسات</span><b>--</b></div>
+        <div class="sys-item" id="pTrn"><span>كاميرا الإشارة</span><b>--</b></div>
       </div>
     </section>
 
-    <!-- بطاقة سجل الرحلات الأوفلاين -->
+    <!-- 5. سجل الرحلات المحفوظة أوفلاين -->
     <section class="card">
       <div class="card-h">
         <h2>سجل الرحلات المحفوظة</h2>
-        <span class="tag" id="tripsCntTag">0 رحلة</span>
+        <span class="meta-tag" id="tripsCntTag">0 رحلة</span>
       </div>
-      <div id="tripsList" style="font-size:13px;color:var(--muted);">
-        عند مزامنة جوالك من شاشة السيارة ستظهر هنا آخر رحلاتك للعرض أوفلاين في أي وقت.
+      <div id="tripsList" style="font-size:13px;color:var(--muted);font-weight:600;">
+        امسح باركود «التطبيق الأوفلاين (PWA)» من شاشة السيارة لمزامنة رحلاتك والبنزين والموقف هنا.
       </div>
     </section>
 
-    <!-- دليل التثبيت على الشاشة الرئيسية -->
-    <section class="card" style="font-size:12.5px;color:var(--muted);">
-      <div style="font-weight:800;color:var(--text);margin-bottom:4px;">تثبيت كتطبيق مستقل على جوالك:</div>
-      <div><b>آيفون (Safari):</b> اضغط زر المشاركة بالأسفل ← اختر «إضافة إلى الشاشة الرئيسية».</div>
-      <div style="margin-top:3px;"><b>أندرويد (Chrome):</b> اضغط قائمة النقاط الثلاث بالأعلى ← اختر «تثبيت التطبيق».</div>
-    </section>
+    <div class="install-note">
+      للتثبيت كتطبيق مستقل: في الآيفون اضغط <b>مشاركة ← إضافة إلى الشاشة الرئيسية</b>، وفي الأندرويد اضغط <b>تثبيت التطبيق</b>.
+    </div>
   </div>
 
   <div class="toast" id="toastEl"></div>
 
   <script>
-    // تسجيل Service Worker الرسمي للعمل 100% أوفلاين عبر HTTPS
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./phone-sw.js').then(function () {
         var tag = document.getElementById('pwaStateTag');
-        if (tag) tag.textContent = 'جاهز أوفلاين 100%';
+        if (tag) tag.textContent = 'أوفلاين 100%';
       }).catch(function () {});
     }
 
@@ -244,20 +478,22 @@
       window._tTmr = setTimeout(function () { el.style.display = 'none'; }, 2800);
     }
 
+    // الافتراضي: النمط النهاري اللؤلؤي (الخيار 3) مع دعم التبديل للداكن بلمسة واحدة
     function applyTheme(m) {
-      var isL = (m === 'light');
-      document.documentElement.classList.toggle('light', isL);
+      var isD = (m === 'dark');
+      document.documentElement.classList.toggle('dark', isD);
       var b = document.getElementById('btnTheme');
-      if (b) b.textContent = isL ? 'داكن' : 'نهاري';
+      if (b) b.textContent = isD ? 'نهاري' : 'داكن';
+      var mt = document.querySelector('meta[name="theme-color"]');
+      if (mt) mt.setAttribute('content', isD ? '#090b10' : '#f4f6f9');
     }
     function toggleTheme() {
-      var nxt = lsGet('ep_pwa_theme', 'dark') === 'light' ? 'dark' : 'light';
-      lsSet('ep_pwa_theme', nxt);
+      var nxt = lsGet('ep_pwa_theme_v2', 'light') === 'dark' ? 'light' : 'dark';
+      lsSet('ep_pwa_theme_v2', nxt);
       applyTheme(nxt);
     }
-    applyTheme(lsGet('ep_pwa_theme', 'dark'));
+    applyTheme(lsGet('ep_pwa_theme_v2', 'light'));
 
-    // استقبال بيانات المزامنة الفورية القادمة من شاشة السيارة عبر الرابط (#sync=...)
     function ingestSyncHash() {
       try {
         var h = String(location.hash || '');
@@ -275,7 +511,7 @@
             lsSet('ep_pwa_lng', Number(payload.lng || 0).toFixed(6));
           }
           lsSet('ep_pwa_sync_at', payload.ts || new Date().toLocaleTimeString('ar-SA', { hour: '2-digit', minute: '2-digit' }));
-          toast('تمت مزامنة بيانات سيارتك بنجاح — تعمل الآن أوفلاين 100%');
+          toast('تمت مزامنة بيانات إيدو بلس 2025 بنجاح');
           try { history.replaceState(null, '', location.pathname); } catch (e2) {}
         }
       } catch (e) {}
@@ -290,7 +526,7 @@
     }
 
     function renderAll() {
-      var carUrl = lsGet('ep_pwa_car_url', 'http://192.168.43.1:8765');
+      var carUrl = lsGet('ep_pwa_car_url', 'http://192.168.43.1:8787');
       var ipIn = document.getElementById('carIpInput');
       var liveA = document.getElementById('btnOpenCarLive');
       if (ipIn) ipIn.value = carUrl;
@@ -298,7 +534,7 @@
 
       var syncAt = lsGet('ep_pwa_sync_at', '');
       var syncEl = document.getElementById('lastSyncTxt');
-      if (syncEl) syncEl.textContent = syncAt ? ('آخر مزامنة: ' + syncAt + ' • محفوظ أوفلاين') : 'بوابة السيارة الأوفلاين الدائمة';
+      if (syncEl) syncEl.textContent = syncAt ? ('يعمل أوفلاين 100% · آخر مزامنة ' + syncAt) : 'يعمل أوفلاين 100%';
 
       var snap = null;
       try { snap = JSON.parse(lsGet('ep_pwa_snap', 'null')); } catch (e) {}
@@ -312,7 +548,7 @@
         if (b >= 0) {
           var est = Math.round((b / 8) * fullKm);
           var pct = Math.round((b / 8) * 100);
-          if (fTxt) fTxt.textContent = b + ' / 8 خانات • ' + pct + '%';
+          if (fTxt) fTxt.textContent = b + ' / 8 خانات · ' + pct + '%';
           if (fKm) fKm.textContent = '~' + est + ' كم';
           if (segs && segs.children) {
             var cls = b <= 1 ? 'r' : (b <= 3 ? 'a' : 'g');
@@ -322,7 +558,7 @@
           }
         }
         var gTag = document.getElementById('gearTag');
-        if (gTag) gTag.textContent = 'القير: ' + (snap.gear || '--');
+        if (gTag) gTag.textContent = snap.gear || 'P';
         setPill('pRec', snap.recordOn);
         setPill('pLdw', snap.ldwOn);
         setPill('pRad', snap.radarCamOn);
@@ -332,7 +568,11 @@
       var la = parseFloat(lsGet('ep_pwa_lat', '0')) || 0;
       var lo = parseFloat(lsGet('ep_pwa_lng', '0')) || 0;
       var pTag = document.getElementById('parkCoordTag');
-      if (pTag) pTag.textContent = (Math.abs(la) > 0.5) ? (la.toFixed(4) + ', ' + lo.toFixed(4)) : 'غير مسجل';
+      var pSub = document.getElementById('parkCoordsSub');
+      if (Math.abs(la) > 0.5) {
+        if (pTag) pTag.textContent = 'محفوظ';
+        if (pSub) pSub.textContent = la.toFixed(5) + ', ' + lo.toFixed(5);
+      }
 
       var trips = [];
       try { trips = JSON.parse(lsGet('ep_pwa_trips', '[]')) || []; } catch (e) {}
@@ -343,8 +583,8 @@
         var html = '';
         for (var k = 0; k < trips.length; k++) {
           var t = trips[k];
-          html += '<div class="trip-item"><div class="trip-head"><span>' + escH(t.date || 'رحلة') + '</span><span style="color:#34d399">' + Number(t.distKm || 0).toFixed(1) + ' كم</span></div>'
-            + '<div class="trip-meta">أعلى سرعة: ' + (t.maxSpd || 0) + ' كم/س • الوقود التقديري: ' + Number(t.estFuelL || 0).toFixed(1) + ' لتر</div></div>';
+          html += '<div class="trip-row"><div class="trip-top"><span>' + escH(t.date || 'رحلة') + '</span><span class="trip-dist">' + Number(t.distKm || 0).toFixed(1) + ' كم</span></div>'
+            + '<div class="trip-sub">أعلى سرعة: ' + (t.maxSpd || 0) + ' كم/س · الوقود المقدر: ' + Number(t.estFuelL || 0).toFixed(1) + ' لتر</div></div>';
         }
         tBox.innerHTML = html;
       }

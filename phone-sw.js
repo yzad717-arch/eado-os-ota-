@@ -1,8 +1,9 @@
-// Service Worker رسمي لبوابة إيدو بلس الأوفلاين الدائمة (HTTPS PWA)
-const CACHE_NAME = 'eado-phone-pwa-v1';
+// Service Worker رسمي لبوابة إيدو بلس الأوفلاين الدائمة (HTTPS PWA v2)
+const CACHE_NAME = 'eado-phone-pwa-v2';
 const ASSETS = [
   './phone.html',
-  './phone-manifest.json'
+  './phone-manifest.json',
+  './eado_2025.jpg'
 ];
 
 self.addEventListener('install', function (event) {
@@ -34,7 +35,6 @@ self.addEventListener('fetch', function (event) {
   event.respondWith(
     caches.match(req, { ignoreSearch: true }).then(function (cached) {
       if (cached) {
-        // تحديث صامت بالخلفية عند توفر الإنترنت
         fetch(req).then(function (netRes) {
           if (netRes && netRes.status === 200) {
             caches.open(CACHE_NAME).then(function (c) { c.put(req, netRes.clone()); });
